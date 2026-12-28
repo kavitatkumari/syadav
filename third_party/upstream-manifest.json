@@ -1,0 +1,1687 @@
+{
+  "repository": "https://github.com/sergebulaev/linkedin-skills",
+  "commit": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+  "review_date": "2026-12-28",
+  "files": [
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "bytes": 401,
+      "sha256": "11bad3145534d8736084f19c9aefc97a5698c48db5da92d4ab3cb7bb7c75b8f8",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "bytes": 1776,
+      "sha256": "367efaeccca123fa2e57bcd7df6d76b969268c54b69524b45e120760f76fa52e",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "bytes": 841,
+      "sha256": "1538d15afec8ede5f042c9e7a14074afc5e4e1a34fca14f22d1e944cc8aaddd0",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".claude/skills/linkedin-comment-drafter",
+      "bytes": 37,
+      "sha256": "e72cab50b152064a7dff2d34cdad1ee49d198207e04cec2cc8daa7a89ed107fa",
+      "target": "../../skills/linkedin-comment-drafter",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-content-planner",
+      "bytes": 37,
+      "sha256": "ad5a84646b44ab0c8ab756c218bbed320779b8c446d2d0967eb9627b9e929beb",
+      "target": "../../skills/linkedin-content-planner",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-employee-advocacy",
+      "bytes": 39,
+      "sha256": "aa6af043487121b6cb0b1719755fe7dfbe66bdc844d5fadf93bb7ca62d5fa9ff",
+      "target": "../../skills/linkedin-employee-advocacy",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-engager-analytics",
+      "bytes": 39,
+      "sha256": "a431d2e295b57a92e12a69b004e0a556fdb49644b522bbbbe7932ae7cd58809e",
+      "target": "../../skills/linkedin-engager-analytics",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-hook-extractor",
+      "bytes": 36,
+      "sha256": "25c04c4f00d2dbd57f4700fef35394fb5fe0b364831f9192896b87d2c7fb4bd0",
+      "target": "../../skills/linkedin-hook-extractor",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-humanizer",
+      "bytes": 31,
+      "sha256": "c01186bb0a07e0103ceac5fa1d9482c5ee6d1d8a1ee5c8acfa5233950b42845f",
+      "target": "../../skills/linkedin-humanizer",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-interviewer",
+      "bytes": 33,
+      "sha256": "e04e866dfe9fdcb6b2e18d54ff70b03a0fda92f60d187afc880129e03d4de0fe",
+      "target": "../../skills/linkedin-interviewer",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-post-writer",
+      "bytes": 33,
+      "sha256": "592f31d2ccdfba9ee1ce77c563eae4f0cf11bdc6702eec68a5448ea0fc6cc6ff",
+      "target": "../../skills/linkedin-post-writer",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-profile-optimizer",
+      "bytes": 39,
+      "sha256": "a7c31f7d56b5dd9344d4c7c8388ec9cd69962f0368877b096c6e6c23fe86a167",
+      "target": "../../skills/linkedin-profile-optimizer",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-reply-handler",
+      "bytes": 35,
+      "sha256": "e7beaff414b441e853da82b3d072b3327eab90439ccf57c228e73491758ffa5e",
+      "target": "../../skills/linkedin-reply-handler",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-repurposer",
+      "bytes": 32,
+      "sha256": "b4366171a6f96a9fe39cbb4c3cdc5b19bebd076de45c386d3496cf0acefa2627",
+      "target": "../../skills/linkedin-repurposer",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".claude/skills/linkedin-thread-monitor",
+      "bytes": 36,
+      "sha256": "8c7cf4199096cd9cd16741eecb98a7fefc7106019ca0d5609cb213d723bb058f",
+      "target": "../../skills/linkedin-thread-monitor",
+      "disposition": "symlink inventoried, not followed or installed"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.codex-plugin/plugin.json",
+      "bytes": 1785,
+      "sha256": "52705049f551ef349f4261596aa42556b62b6029aaa692a26ecd539838694907",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.codexignore",
+      "bytes": 100,
+      "sha256": "c20141a93a479c7a544c7e4ebaae520c70c85be9c1248e082187ae4b8f15d9dc",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.env.example",
+      "bytes": 4334,
+      "sha256": "9dc1bd49217bf685c5ac9387203dd24d4920ac4fad809e23819c92d004d08408",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/LICENSE",
+      "bytes": 1070,
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/README.md",
+      "bytes": 33155,
+      "sha256": "2a87b70f744affe20fdb2dbf064a6e53cad55dc0821360aecdffd71170787d52",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/SECURITY.md",
+      "bytes": 2707,
+      "sha256": "7cac650ea197a7b643e5cc586ccf53d59d7bebfb0cc86b60338bef8b51a074d1",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/SKILL.md",
+      "bytes": 5200,
+      "sha256": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/assets/icon.svg",
+      "bytes": 768,
+      "sha256": "5d92b3dafeb1e1a10e91a19096719bd337d21919da47df137d19c5488a66e696",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/assets/linkedin-skills-hero.png",
+      "bytes": 812604,
+      "sha256": "93a6bb8d89fef800f1e20d2295a33542a1a8b9c19aca58998a0a164228296b81",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/__init__.py",
+      "bytes": 2035,
+      "sha256": "e1415532fb346d5aa44a12df8a61acc54c7748a477b730206f6d385140f11198",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/_env.py",
+      "bytes": 4188,
+      "sha256": "1b02da65cff676e393560696afcdb006409e72485a745d7d3737aeffd6abd27d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/apify_client.py",
+      "bytes": 15885,
+      "sha256": "6a311d4e70d84c6a973afb0b9ab4107c88fcf53e910fc86e65b8e47db6210f36",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/approval.py",
+      "bytes": 1736,
+      "sha256": "9251389b96fc753a336b735686754d89617cd29dda701fd05c23bacc666a409d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/backend_selector.py",
+      "bytes": 35899,
+      "sha256": "5eaa0b0825053ca5db48d879b06236580df9486da577d07a89900894210f6cdd",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/grounding.py",
+      "bytes": 6013,
+      "sha256": "7fbc7504d9ff9793967cb25e15250dcf79e0747c6a2961c627cc051e519ec890",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/judge.py",
+      "bytes": 10225,
+      "sha256": "0efbacebb7b9d31a1a12dee87e0b252902f500ce6032b15b573345d382d2e17f",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/memory.py",
+      "bytes": 21400,
+      "sha256": "00c2eb37b509e5509eb7f52e2439e8ed107e7d343857db7a7780f45ddaf82cb6",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/pixfaro_client.py",
+      "bytes": 15883,
+      "sha256": "773b9e1772448c923316a07d6a1b037c9796e5c030056f05262551ffe061dc4d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/publora_client.py",
+      "bytes": 14443,
+      "sha256": "fdac02332f1db927766871946e5e8958a4a2819beb391754cd40196cabcf1607",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/url_parser.py",
+      "bytes": 4473,
+      "sha256": "1238aefe56aaabae07baa9ae801aa5f9a83dc3bb003c12e4b6e08a8195961afd",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/voice_stats.py",
+      "bytes": 5327,
+      "sha256": "b083c4ba3b8cc6c7ac043d67a65e09f168d452935db684e38f8639d415cbd470",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/README.md",
+      "bytes": 772,
+      "sha256": "6eec1fa79e9e45d5de8eb4c23b485b4d14a24a141d1b951c9f69473b141d5a49",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/choices.md",
+      "bytes": 193,
+      "sha256": "416ac59d150acb6aa652f1bacfd4b4159bba6b192138213aa5e0b35fcde6bf79",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/gold/README.md",
+      "bytes": 465,
+      "sha256": "880e10c06c164b4f73666fe0ed09922ef0cf86aeabf01abed7e3d53755b0e026",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/profile.md",
+      "bytes": 181,
+      "sha256": "1973ac24e6d5c3ddb4ff03e884f2195d173ddb9f258572678215ba73cd3e0f37",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/rubric.md",
+      "bytes": 648,
+      "sha256": "82e4b886fedd1af1b97d220b00a52e231bb322a90c1b3ebce138949e37300d5a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/algorithm-heuristics.md",
+      "bytes": 8429,
+      "sha256": "974919862022d577372c71bffbd1adf9a0b229b2950886308cce4a83256dd274",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/engagement-metrics-taxonomy.md",
+      "bytes": 2680,
+      "sha256": "70066d8c125510a95221c6f9615e760a9d8e58a55ec4045c94604ed80760e0a1",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/founder-topics.md",
+      "bytes": 14523,
+      "sha256": "3336c7e36a592361a36824d29b61f05f299eafcfa6ea93a887b26f7b48ff647c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/hook-formulas.md",
+      "bytes": 40431,
+      "sha256": "7909ce17e1ae4332aaf38fa5d9dcf9e0f749b39ac371bb64db452558a1bc8c81",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/industry-benchmarks.md",
+      "bytes": 3805,
+      "sha256": "efdbc6e8cd83972301caeaf562302d3aa06a5d0531a35d83bfe348ba9b1f2b98",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/mcp-read-layer.md",
+      "bytes": 8009,
+      "sha256": "344717b9bf8b223ce894979646ea934e686bd4861c5b143318b0ebb0e8282c9d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/memory.md",
+      "bytes": 7427,
+      "sha256": "246e3183c65a89456045c0002713d0f29230386cf25cbaff3f6af8fd4e1f1a10",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/operating-rules.md",
+      "bytes": 6503,
+      "sha256": "8773625b84392f6617b7db210fd0d769362efc5d202b08bcbd03335fa146211c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/precedence.md",
+      "bytes": 5887,
+      "sha256": "d248874c876d7fc1dedd685e722af935e600c7e728eebb1968deed5a98613e26",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/story-bank.md",
+      "bytes": 3596,
+      "sha256": "5ef69361def9f53b5c3533b1bbcc413e35a2c8c03f00a1224095d8f0f94ab857",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/untrusted-content.md",
+      "bytes": 3101,
+      "sha256": "d96a8e3e90072443883ce7567e1c59d1f10db6a2622281ff9764be0eea827d0e",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/voice-profile.md",
+      "bytes": 3008,
+      "sha256": "0b57c1d3c6f7de5a0e456195d3b50abf4fef8bd4b157a19b4e92698665b8eada",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/voice-rules.md",
+      "bytes": 2775,
+      "sha256": "bd917ac20570f1e3e113ad10337af5a8d80e2c4e9666398cda89940f8ffcdb7a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/requirements-lock.txt",
+      "bytes": 238,
+      "sha256": "923975adb46cab2b74cb59af14eafc027278c6b3831202af63a5b8c600b94752",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/requirements.txt",
+      "bytes": 38,
+      "sha256": "6602f8cb4d70a2d3001dd4fb9b52965429afed672fa1c2880ffc93ce0b398aa3",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_actor_inputs.py",
+      "bytes": 5936,
+      "sha256": "02318cfbed811c592926ae23099bb7a9b368f97ccbafad4c8a6cd39bdab3179a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_config.py",
+      "bytes": 15162,
+      "sha256": "5877a20485ae0aff55c26eb5aa3ccb4e6f5b07955e39792c1c3c84dc10fce03c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_frontmatter.py",
+      "bytes": 3856,
+      "sha256": "f52ca33a25571e48acd6456f6e480eb069963fda585d06a741df0c21700b19ef",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_no_secrets.py",
+      "bytes": 4899,
+      "sha256": "3efc6b833ef0495b3910e38338be065f1d6a1c99e2c3dd71c0a7f2716d1f983b",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/judge.py",
+      "bytes": 4439,
+      "sha256": "7ad4c3f7450cb6fa9002de92d5ae199d913edcd1710388672bd4c69750f6f40a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/memory.py",
+      "bytes": 3585,
+      "sha256": "9f8bb8620ea40cf7053ead4179c78fb4531586fb46405c139840f4453eb909dc",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/post_comment.py",
+      "bytes": 3015,
+      "sha256": "3dfec2df8f1b54813c608ea12384eebdef8385a2961528ebf92b5b67d047f415",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/schedule_post.py",
+      "bytes": 4459,
+      "sha256": "883f25a4ed7513df1c81b339dfe9adeb6b445042e980e129688bc25262d25576",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/selftest.py",
+      "bytes": 24655,
+      "sha256": "867012cc32399043c78b264bbc30d383a6d1a540cf1d140cedf0b08d140ba749",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/voice_stats.py",
+      "bytes": 2491,
+      "sha256": "f359a94bfefb6b8b3d8978f16289ce9da4f8eda22ae4723e636b7dbaef534699",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
+      "bytes": 10249,
+      "sha256": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/comment-templates.md",
+      "bytes": 7855,
+      "sha256": "496fcb4852c2e79e601eaf23ac79a978b3fe3096076518269254e00bf427be17",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/examples.md",
+      "bytes": 433,
+      "sha256": "3c1d891b8c66b9654d73ddbe62a359720ec389cc3b2be489810cc8e00dee47c3",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/voice-rules.md",
+      "bytes": 96,
+      "sha256": "2f34986133c7ab70c00ebc92fade4e060dcff903e0c1cb3dca64e0f96bebe701",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
+      "bytes": 9460,
+      "sha256": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/references/example-plan-week.md",
+      "bytes": 5166,
+      "sha256": "b7f5da1fab977e42ceaa1b5c4714f22bf1ef9bdf8ea3f2057a19bdd3babac4c6",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/references/pillars-framework.md",
+      "bytes": 9636,
+      "sha256": "399e53bf059e1d386e7d1877c7da7c5aaeb6747c363cfce28ef7ada60b18c645",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
+      "bytes": 6697,
+      "sha256": "a20131347574fec80f76196d9f858f69eb0965c07ad2d006934bef5675aa7c91",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/advocacy-principles.md",
+      "bytes": 3564,
+      "sha256": "3fc6f918bd5c1c46b8f272e05b9d75075db4862a7531c9604c21a103505941b4",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/governance-playbook.md",
+      "bytes": 5482,
+      "sha256": "a3955bd7d050b2b5961d67fa2023fa924b1f7f28d514786d525fcec446873bee",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/team-cadence-matrix.md",
+      "bytes": 3788,
+      "sha256": "eaa81e3752353e0fa1dc73d36ad30fe1d9588722df20a6943796d303ebc4190f",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
+      "bytes": 7751,
+      "sha256": "947377eb90dd6aa46b7c4ec1a226467ffea1da884f94f3d8b3d37fb5d30693c9",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/references/output-spec.md",
+      "bytes": 2100,
+      "sha256": "b75daf78585f573263dd182731041ff7ad2499b9fa51c7a29891021bc4f7542f",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
+      "bytes": 5320,
+      "sha256": "45e8bfd1ec4abb8d30243de63fb3217482b81344838d74fb2d75039b3577ec9b",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/references/classification-rules.md",
+      "bytes": 3381,
+      "sha256": "a936a09b9ff8c9336112f0364c096d74a9c74ca4bb624149aba60cdf3f930203",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/references/examples.md",
+      "bytes": 959,
+      "sha256": "b346c97edeaa0c51f02e27d7ca26a2aaf0afb629c93d0b16e3d642419be68256",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
+      "bytes": 19671,
+      "sha256": "8ba0af1a5deb5bdfacd49892674ffa9ce8dd2a5440cbd33fc7120e07295090ea",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-ai-tells.md",
+      "bytes": 11884,
+      "sha256": "87baf1ae90f04d2c8c5cb519ab65ecf48f961730548deeadcc737d51f22cb104",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-checklist.md",
+      "bytes": 3951,
+      "sha256": "97d56b8c0437547a305fddbcb741829835534369f8b9f6bb7e1911ea3943b496",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-examples.md",
+      "bytes": 452,
+      "sha256": "932c6a2465f02946f113a22ec9f882bffb3d6e4bda69c98770379a147d553de0",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/detector-list.md",
+      "bytes": 6227,
+      "sha256": "fe4022919aa78e9a462e62387d6c4409e3ec75c125a6382c3513195d5afa0f4c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/emoji-patterns.md",
+      "bytes": 3845,
+      "sha256": "0d0334be2d4cf9700876cda92d2d8992a0d713aa2044059e5e1a340df8831c27",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/examples.md",
+      "bytes": 1441,
+      "sha256": "5c30bb5699ff29661dadb5fa63438792eff30b710f960c02520df6f5ec52ea7a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/rules-explainer.md",
+      "bytes": 15137,
+      "sha256": "b1fc35ea0a3d364ea0bcfbb50ade0c9bb7096e855ff9ac4c9c38786ce72bbcff",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/scrub-rules.md",
+      "bytes": 27676,
+      "sha256": "9716865a9f78fb06f191c1b09836f28dcdb7753bee5336fe55d3754d6e90540d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/tier-rationale.md",
+      "bytes": 17700,
+      "sha256": "7c5fc51ff281adff25ba5e99b1dac3f7f70c615f90e61b80f45c4a97524e19fa",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/v3-changes.md",
+      "bytes": 3232,
+      "sha256": "61ab67a0a48d058971d8480f579dd19033d0534a76e68aa3d24c7621f786af52",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/voice-fingerprint.md",
+      "bytes": 5434,
+      "sha256": "2eb1af1a0b9a1f6a62dfb5ccd89f17cc73b99bfb883792fb8897a66acca40c4d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts/detectors.env.example",
+      "bytes": 428,
+      "sha256": "26eaf2f5f05abef88e6f23aacaf636fc55289f9a91c5a8cbc47518a98451ded5",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts/test_detectors.py",
+      "bytes": 13315,
+      "sha256": "6d6b2fa88bddf6f006a538e622092efae134e9c413e9428221a2508b052faed2",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/detector-tester.md",
+      "bytes": 6148,
+      "sha256": "91a5f3941c0af3be93b0d1eae6efb6df0837dce58af65468835913e54b7a4833",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/emoji-detector.md",
+      "bytes": 3993,
+      "sha256": "fa4323dfc7792a025a29fd25d96ba13f29de9db6f99f1d5c2486b711e257696c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/illustration.md",
+      "bytes": 7875,
+      "sha256": "4e75abf5100e743130f9a016265809e41c6855547de5914d250fab8d498e4035",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/judge.md",
+      "bytes": 4345,
+      "sha256": "9853c669be6fa82174eea7295fc4be9a884c0e60ef49d0ed0488cafc49fff117",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/learn-from-edits.md",
+      "bytes": 3432,
+      "sha256": "386fd77596996d2a397ba868bb659c07a956c01490bf2a9a6540cf0dc79f451e",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/post-audit.md",
+      "bytes": 4974,
+      "sha256": "83be4f7e755143780a4bcfb0bf3b8f8b592095816f07f80a87010ea56aa9605a",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/rubric-setup.md",
+      "bytes": 4311,
+      "sha256": "2cb8ee5d3b0b5f14161b9ead032a875452895b7ace82b59c4f01487b78ba4947",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/rules-explainer.md",
+      "bytes": 5371,
+      "sha256": "3b2a8c0b5eaab8fdc7ce1bcba77964a97712c42501f50b6ecac6891c1a64ca25",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/voice-profile.md",
+      "bytes": 3675,
+      "sha256": "6b09950701ad583362e73123c937c9578afae81f214a12d70995f4fab65b08b3",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
+      "bytes": 9786,
+      "sha256": "3d00afd3a32e76e7d8bf9949836fce8b595c65863ec5a0595129b196e0e303cb",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/references/question-bank.md",
+      "bytes": 4433,
+      "sha256": "eebde9772408326129a1cc98b8431034292bb58bd451ab494c58dad5c465ef9b",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
+      "bytes": 17115,
+      "sha256": "74f0e0057f1bde140465024c5eff570564a66ddc9757eb46bd52542582198bc2",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/algorithm-heuristics.md",
+      "bytes": 114,
+      "sha256": "52f2508ad1374bc8c5a021bcd4d6fa78a927822ad60bd2896656d7b8abebb0d1",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/hook-formulas.md",
+      "bytes": 100,
+      "sha256": "3140a869ea0857039fbb12a11bb5e418d7ee8f49e7315afddcb6507bc214f0de",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/humanizer-checklist.md",
+      "bytes": 6504,
+      "sha256": "36340062a0c8d119fae3da31923a6d1791cf7b6819f0cb263d95426a3e9290d8",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/pair-mode.md",
+      "bytes": 2632,
+      "sha256": "914816fb112148fb313ffd18ca95511833a2f5fd5cd031b0c41c2670c746a272",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/reach-caveats-2026.md",
+      "bytes": 2169,
+      "sha256": "c5a715e0f32e5adfe4b9c77806b57bdc7d1b9a2f605d8ff0b31a5f94986bfa64",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/source-grounding.md",
+      "bytes": 4095,
+      "sha256": "5bb6283ed08c00f42ae6dfbfcfddebc57f50292034d1415ae9467ff104193681",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
+      "bytes": 6369,
+      "sha256": "2f38bb61549f194ecd27fd02aca1cb9176bf2de1bb388e514aad37fe61b1a8ea",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/about-section-templates.md",
+      "bytes": 2717,
+      "sha256": "61d20273275e75409652ffc7f13affe6c572eee400a2c5298605c1b0a7c6aa0c",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/banner-photo-specs.md",
+      "bytes": 2245,
+      "sha256": "918c60044be5f3ac555fb411e052f389738cbab8623c20ca39bf23275e0b07ea",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/experience-skills-rules.md",
+      "bytes": 4045,
+      "sha256": "9dd685a08f59e306fa1ec58b68d2f727407fe6f42f36aab2bd45ff5cb4210282",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/featured-section-playbook.md",
+      "bytes": 3125,
+      "sha256": "ef3209ad7177bab98b497b877297dcc988a01351ab021f4d4bbc656168d68976",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/profile-headline-formulas.md",
+      "bytes": 2296,
+      "sha256": "8307154ec1c8a5b8eeb9dddd367a3e6d98711a3d9c8a095621dc21dfd5781e3d",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
+      "bytes": 15770,
+      "sha256": "ec7100a9c93a50daf3f1f9b03f6d3a0c527fae7487519b0744dc8baca52c81fa",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/examples.md",
+      "bytes": 1322,
+      "sha256": "6cfc52ab82628d6b0840fd0854ad4592fa1d270bc591ae7c083c0b8bd20d6b34",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/filtering-rules.md",
+      "bytes": 2666,
+      "sha256": "06238bd00828b4fddbb24e859015d8de8b982e88489f0188bf980991e7ecda38",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/reply-templates.md",
+      "bytes": 2297,
+      "sha256": "6892fbd90ab2b5ff15e18f49587cc64aab347cb12328abc23bb5996063911ab7",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/threading-rules.md",
+      "bytes": 2930,
+      "sha256": "f4fd5974a5e9639bbd31bbc1af5e067aa24fc40f71441e2d325b50eefba504cf",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
+      "bytes": 7739,
+      "sha256": "5034031d3db3a2ccd965ce1ab16d60e7aa3f6233aa003195b086a5800b01221b",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
+      "bytes": 6429,
+      "sha256": "a9eb720a804a0ebd5e5f3c4006376bf6949e6b7e44fbf8a4aa1eba2847a1f5f8",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/references/output-spec.md",
+      "bytes": 1219,
+      "sha256": "462d8f001365c3a28ca4668e3adf3dadbc953ab97cf66033c1da845573fbc260",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/references/thread-timing.md",
+      "bytes": 3572,
+      "sha256": "7ad105f964a8e06df292d36ade7cab5087ea36ef7f32fa7d1bc23f34871f8ee9",
+      "disposition": "duplicate package; inventory only"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "bytes": 1785,
+      "sha256": "52705049f551ef349f4261596aa42556b62b6029aaa692a26ecd539838694907",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".codexignore",
+      "bytes": 100,
+      "sha256": "c20141a93a479c7a544c7e4ebaae520c70c85be9c1248e082187ae4b8f15d9dc",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 4334,
+      "sha256": "9dc1bd49217bf685c5ac9387203dd24d4920ac4fad809e23819c92d004d08408",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "bytes": 205,
+      "sha256": "e355c2fd8769e2be7ea27a63ea574fa64dd24254d92ddd547456b53712283ccd",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".github/workflows/hol-plugin-scanner.yml",
+      "bytes": 614,
+      "sha256": "1df267eac4982396def055651a9504f6cc35fcd2072758f143312de4b3021546",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".github/workflows/verify-references.yml",
+      "bytes": 1354,
+      "sha256": "50bba6e3a200ffc3c38aa75950917838e9183711fc2a44903a5058964eb588ba",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 580,
+      "sha256": "5fd81d75e2c1fa98338e8b7a13b2a481bd389254db005b6715dbdeaf583a700b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 11038,
+      "sha256": "40d0ce61933cb14b59f5aec2c50d8c56307cfb03edd34c73c311730846440765",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 13500,
+      "sha256": "d44e7d803453a91f04bc25d957b3962fb810195ed9e716c55d208b3b1e90a561",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1070,
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "README.md",
+      "bytes": 33155,
+      "sha256": "2a87b70f744affe20fdb2dbf064a6e53cad55dc0821360aecdffd71170787d52",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 2707,
+      "sha256": "7cac650ea197a7b643e5cc586ccf53d59d7bebfb0cc86b60338bef8b51a074d1",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 5200,
+      "sha256": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "assets/icon.svg",
+      "bytes": 768,
+      "sha256": "5d92b3dafeb1e1a10e91a19096719bd337d21919da47df137d19c5488a66e696",
+      "disposition": "binary/branding asset; inventory only"
+    },
+    {
+      "path": "assets/linkedin-skills-hero.png",
+      "bytes": 812604,
+      "sha256": "93a6bb8d89fef800f1e20d2295a33542a1a8b9c19aca58998a0a164228296b81",
+      "disposition": "binary/branding asset; inventory only"
+    },
+    {
+      "path": "evals/plugin_cases.json",
+      "bytes": 3693,
+      "sha256": "93bde850eb7605ca293a370d284b82e8f6f2802bdd17cfaa8d8eac630c03c4a8",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "evals/plugin_evals.py",
+      "bytes": 8902,
+      "sha256": "33fd4fa116cdbc8e42ce0a55373f5b333501933e9b1d598e60045c01278337dd",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "evals/run_evals.py",
+      "bytes": 34833,
+      "sha256": "87540179fa67addbf12ec469b5a60cb7393ae25c910ddd22c050ccd393fcc24f",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "evals/runs/2026-11-30-voice-rubric/grading.json",
+      "bytes": 1794,
+      "sha256": "8f64930a8260fb6960ef73e60bb1af4c50bab96573e472049bc57354d79ac9db",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "evals/runs/2026-12-04-engager-icp/grading.json",
+      "bytes": 2932,
+      "sha256": "f788dd8e9b57837734f6128522e9da7d239785e90a63b91d07d23179fc284354",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "lib/__init__.py",
+      "bytes": 2035,
+      "sha256": "e1415532fb346d5aa44a12df8a61acc54c7748a477b730206f6d385140f11198",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/_env.py",
+      "bytes": 4188,
+      "sha256": "1b02da65cff676e393560696afcdb006409e72485a745d7d3737aeffd6abd27d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/apify_client.py",
+      "bytes": 15885,
+      "sha256": "6a311d4e70d84c6a973afb0b9ab4107c88fcf53e910fc86e65b8e47db6210f36",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/approval.py",
+      "bytes": 1736,
+      "sha256": "9251389b96fc753a336b735686754d89617cd29dda701fd05c23bacc666a409d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/backend_selector.py",
+      "bytes": 35899,
+      "sha256": "5eaa0b0825053ca5db48d879b06236580df9486da577d07a89900894210f6cdd",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/grounding.py",
+      "bytes": 6013,
+      "sha256": "7fbc7504d9ff9793967cb25e15250dcf79e0747c6a2961c627cc051e519ec890",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/judge.py",
+      "bytes": 10225,
+      "sha256": "0efbacebb7b9d31a1a12dee87e0b252902f500ce6032b15b573345d382d2e17f",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/memory.py",
+      "bytes": 21400,
+      "sha256": "00c2eb37b509e5509eb7f52e2439e8ed107e7d343857db7a7780f45ddaf82cb6",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/pixfaro_client.py",
+      "bytes": 15883,
+      "sha256": "773b9e1772448c923316a07d6a1b037c9796e5c030056f05262551ffe061dc4d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/publora_client.py",
+      "bytes": 14443,
+      "sha256": "fdac02332f1db927766871946e5e8958a4a2819beb391754cd40196cabcf1607",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/url_parser.py",
+      "bytes": 4473,
+      "sha256": "1238aefe56aaabae07baa9ae801aa5f9a83dc3bb003c12e4b6e08a8195961afd",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "lib/voice_stats.py",
+      "bytes": 5327,
+      "sha256": "b083c4ba3b8cc6c7ac043d67a65e09f168d452935db684e38f8639d415cbd470",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "memory.example/README.md",
+      "bytes": 772,
+      "sha256": "6eec1fa79e9e45d5de8eb4c23b485b4d14a24a141d1b951c9f69473b141d5a49",
+      "disposition": "public author templates; inventory only; replaced with blank workbench templates"
+    },
+    {
+      "path": "memory.example/choices.md",
+      "bytes": 193,
+      "sha256": "416ac59d150acb6aa652f1bacfd4b4159bba6b192138213aa5e0b35fcde6bf79",
+      "disposition": "public author templates; inventory only; replaced with blank workbench templates"
+    },
+    {
+      "path": "memory.example/gold/README.md",
+      "bytes": 465,
+      "sha256": "880e10c06c164b4f73666fe0ed09922ef0cf86aeabf01abed7e3d53755b0e026",
+      "disposition": "public author templates; inventory only; replaced with blank workbench templates"
+    },
+    {
+      "path": "memory.example/profile.md",
+      "bytes": 181,
+      "sha256": "1973ac24e6d5c3ddb4ff03e884f2195d173ddb9f258572678215ba73cd3e0f37",
+      "disposition": "public author templates; inventory only; replaced with blank workbench templates"
+    },
+    {
+      "path": "memory.example/rubric.md",
+      "bytes": 648,
+      "sha256": "82e4b886fedd1af1b97d220b00a52e231bb322a90c1b3ebce138949e37300d5a",
+      "disposition": "public author templates; inventory only; replaced with blank workbench templates"
+    },
+    {
+      "path": "references/algorithm-heuristics.md",
+      "bytes": 8429,
+      "sha256": "974919862022d577372c71bffbd1adf9a0b229b2950886308cce4a83256dd274",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/engagement-metrics-taxonomy.md",
+      "bytes": 2680,
+      "sha256": "70066d8c125510a95221c6f9615e760a9d8e58a55ec4045c94604ed80760e0a1",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/founder-topics.md",
+      "bytes": 14523,
+      "sha256": "3336c7e36a592361a36824d29b61f05f299eafcfa6ea93a887b26f7b48ff647c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/hook-formulas.md",
+      "bytes": 40431,
+      "sha256": "7909ce17e1ae4332aaf38fa5d9dcf9e0f749b39ac371bb64db452558a1bc8c81",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/industry-benchmarks.md",
+      "bytes": 3805,
+      "sha256": "efdbc6e8cd83972301caeaf562302d3aa06a5d0531a35d83bfe348ba9b1f2b98",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/mcp-read-layer.md",
+      "bytes": 8009,
+      "sha256": "344717b9bf8b223ce894979646ea934e686bd4861c5b143318b0ebb0e8282c9d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/memory.md",
+      "bytes": 7427,
+      "sha256": "246e3183c65a89456045c0002713d0f29230386cf25cbaff3f6af8fd4e1f1a10",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/operating-rules.md",
+      "bytes": 6503,
+      "sha256": "8773625b84392f6617b7db210fd0d769362efc5d202b08bcbd03335fa146211c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/precedence.md",
+      "bytes": 5887,
+      "sha256": "d248874c876d7fc1dedd685e722af935e600c7e728eebb1968deed5a98613e26",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/story-bank.md",
+      "bytes": 3596,
+      "sha256": "5ef69361def9f53b5c3533b1bbcc413e35a2c8c03f00a1224095d8f0f94ab857",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/untrusted-content.md",
+      "bytes": 3101,
+      "sha256": "d96a8e3e90072443883ce7567e1c59d1f10db6a2622281ff9764be0eea827d0e",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/voice-profile.md",
+      "bytes": 3008,
+      "sha256": "0b57c1d3c6f7de5a0e456195d3b50abf4fef8bd4b157a19b4e92698665b8eada",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "references/voice-rules.md",
+      "bytes": 2775,
+      "sha256": "bd917ac20570f1e3e113ad10337af5a8d80e2c4e9666398cda89940f8ffcdb7a",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "bytes": 443,
+      "sha256": "bac0bd0f35ad8678b0cea524d7a3478d4f715cdef7ece0258b50d4bc67cedd75",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "bytes": 238,
+      "sha256": "923975adb46cab2b74cb59af14eafc027278c6b3831202af63a5b8c600b94752",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 38,
+      "sha256": "6602f8cb4d70a2d3001dd4fb9b52965429afed672fa1c2880ffc93ce0b398aa3",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/check_actor_inputs.py",
+      "bytes": 5936,
+      "sha256": "02318cfbed811c592926ae23099bb7a9b368f97ccbafad4c8a6cd39bdab3179a",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/check_config.py",
+      "bytes": 15162,
+      "sha256": "5877a20485ae0aff55c26eb5aa3ccb4e6f5b07955e39792c1c3c84dc10fce03c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/check_frontmatter.py",
+      "bytes": 3856,
+      "sha256": "f52ca33a25571e48acd6456f6e480eb069963fda585d06a741df0c21700b19ef",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/check_markdown_references.py",
+      "bytes": 1743,
+      "sha256": "12893654b48eca05311d745a8c626b50632d21bebd5319cb93326049e5f179d4",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/check_no_secrets.py",
+      "bytes": 4899,
+      "sha256": "3efc6b833ef0495b3910e38338be065f1d6a1c99e2c3dd71c0a7f2716d1f983b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/judge.py",
+      "bytes": 4439,
+      "sha256": "7ad4c3f7450cb6fa9002de92d5ae199d913edcd1710388672bd4c69750f6f40a",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/memory.py",
+      "bytes": 3585,
+      "sha256": "9f8bb8620ea40cf7053ead4179c78fb4531586fb46405c139840f4453eb909dc",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/post_comment.py",
+      "bytes": 3015,
+      "sha256": "3dfec2df8f1b54813c608ea12384eebdef8385a2961528ebf92b5b67d047f415",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/schedule_post.py",
+      "bytes": 4459,
+      "sha256": "883f25a4ed7513df1c81b339dfe9adeb6b445042e980e129688bc25262d25576",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/selftest.py",
+      "bytes": 24655,
+      "sha256": "867012cc32399043c78b264bbc30d383a6d1a540cf1d140cedf0b08d140ba749",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/sync_codex_marketplace.py",
+      "bytes": 4337,
+      "sha256": "749a53b43415e0db41c15d26068d65c482aee231af4063a5ff73670718a0f67f",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "scripts/voice_stats.py",
+      "bytes": 2491,
+      "sha256": "f359a94bfefb6b8b3d8978f16289ce9da4f8eda22ae4723e636b7dbaef534699",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/SKILL.md",
+      "bytes": 10249,
+      "sha256": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/comment-templates.md",
+      "bytes": 7855,
+      "sha256": "496fcb4852c2e79e601eaf23ac79a978b3fe3096076518269254e00bf427be17",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/examples.md",
+      "bytes": 433,
+      "sha256": "3c1d891b8c66b9654d73ddbe62a359720ec389cc3b2be489810cc8e00dee47c3",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/voice-rules.md",
+      "bytes": 96,
+      "sha256": "2f34986133c7ab70c00ebc92fade4e060dcff903e0c1cb3dca64e0f96bebe701",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-content-planner/SKILL.md",
+      "bytes": 9460,
+      "sha256": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-content-planner/references/example-plan-week.md",
+      "bytes": 5166,
+      "sha256": "b7f5da1fab977e42ceaa1b5c4714f22bf1ef9bdf8ea3f2057a19bdd3babac4c6",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-content-planner/references/pillars-framework.md",
+      "bytes": 9636,
+      "sha256": "399e53bf059e1d386e7d1877c7da7c5aaeb6747c363cfce28ef7ada60b18c645",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/SKILL.md",
+      "bytes": 6697,
+      "sha256": "a20131347574fec80f76196d9f858f69eb0965c07ad2d006934bef5675aa7c91",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/advocacy-principles.md",
+      "bytes": 3564,
+      "sha256": "3fc6f918bd5c1c46b8f272e05b9d75075db4862a7531c9604c21a103505941b4",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/governance-playbook.md",
+      "bytes": 5482,
+      "sha256": "a3955bd7d050b2b5961d67fa2023fa924b1f7f28d514786d525fcec446873bee",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/team-cadence-matrix.md",
+      "bytes": 3788,
+      "sha256": "eaa81e3752353e0fa1dc73d36ad30fe1d9588722df20a6943796d303ebc4190f",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/SKILL.md",
+      "bytes": 7751,
+      "sha256": "947377eb90dd6aa46b7c4ec1a226467ffea1da884f94f3d8b3d37fb5d30693c9",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/references/output-spec.md",
+      "bytes": 2100,
+      "sha256": "b75daf78585f573263dd182731041ff7ad2499b9fa51c7a29891021bc4f7542f",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/SKILL.md",
+      "bytes": 5320,
+      "sha256": "45e8bfd1ec4abb8d30243de63fb3217482b81344838d74fb2d75039b3577ec9b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/references/classification-rules.md",
+      "bytes": 3381,
+      "sha256": "a936a09b9ff8c9336112f0364c096d74a9c74ca4bb624149aba60cdf3f930203",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/references/examples.md",
+      "bytes": 959,
+      "sha256": "b346c97edeaa0c51f02e27d7ca26a2aaf0afb629c93d0b16e3d642419be68256",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/SKILL.md",
+      "bytes": 19671,
+      "sha256": "8ba0af1a5deb5bdfacd49892674ffa9ce8dd2a5440cbd33fc7120e07295090ea",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-ai-tells.md",
+      "bytes": 11884,
+      "sha256": "87baf1ae90f04d2c8c5cb519ab65ecf48f961730548deeadcc737d51f22cb104",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-checklist.md",
+      "bytes": 3951,
+      "sha256": "97d56b8c0437547a305fddbcb741829835534369f8b9f6bb7e1911ea3943b496",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-examples.md",
+      "bytes": 452,
+      "sha256": "932c6a2465f02946f113a22ec9f882bffb3d6e4bda69c98770379a147d553de0",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/detector-list.md",
+      "bytes": 6227,
+      "sha256": "fe4022919aa78e9a462e62387d6c4409e3ec75c125a6382c3513195d5afa0f4c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/emoji-patterns.md",
+      "bytes": 3845,
+      "sha256": "0d0334be2d4cf9700876cda92d2d8992a0d713aa2044059e5e1a340df8831c27",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/examples.md",
+      "bytes": 1441,
+      "sha256": "5c30bb5699ff29661dadb5fa63438792eff30b710f960c02520df6f5ec52ea7a",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/rules-explainer.md",
+      "bytes": 15137,
+      "sha256": "b1fc35ea0a3d364ea0bcfbb50ade0c9bb7096e855ff9ac4c9c38786ce72bbcff",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/scrub-rules.md",
+      "bytes": 27676,
+      "sha256": "9716865a9f78fb06f191c1b09836f28dcdb7753bee5336fe55d3754d6e90540d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/tier-rationale.md",
+      "bytes": 17700,
+      "sha256": "7c5fc51ff281adff25ba5e99b1dac3f7f70c615f90e61b80f45c4a97524e19fa",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/v3-changes.md",
+      "bytes": 3232,
+      "sha256": "61ab67a0a48d058971d8480f579dd19033d0534a76e68aa3d24c7621f786af52",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/voice-fingerprint.md",
+      "bytes": 5434,
+      "sha256": "2eb1af1a0b9a1f6a62dfb5ccd89f17cc73b99bfb883792fb8897a66acca40c4d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/scripts/detectors.env.example",
+      "bytes": 428,
+      "sha256": "26eaf2f5f05abef88e6f23aacaf636fc55289f9a91c5a8cbc47518a98451ded5",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/scripts/test_detectors.py",
+      "bytes": 13315,
+      "sha256": "6d6b2fa88bddf6f006a538e622092efae134e9c413e9428221a2508b052faed2",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/detector-tester.md",
+      "bytes": 6148,
+      "sha256": "91a5f3941c0af3be93b0d1eae6efb6df0837dce58af65468835913e54b7a4833",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/emoji-detector.md",
+      "bytes": 3993,
+      "sha256": "fa4323dfc7792a025a29fd25d96ba13f29de9db6f99f1d5c2486b711e257696c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/illustration.md",
+      "bytes": 7875,
+      "sha256": "4e75abf5100e743130f9a016265809e41c6855547de5914d250fab8d498e4035",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/judge.md",
+      "bytes": 4345,
+      "sha256": "9853c669be6fa82174eea7295fc4be9a884c0e60ef49d0ed0488cafc49fff117",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/learn-from-edits.md",
+      "bytes": 3432,
+      "sha256": "386fd77596996d2a397ba868bb659c07a956c01490bf2a9a6540cf0dc79f451e",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/post-audit.md",
+      "bytes": 4974,
+      "sha256": "83be4f7e755143780a4bcfb0bf3b8f8b592095816f07f80a87010ea56aa9605a",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/rubric-setup.md",
+      "bytes": 4311,
+      "sha256": "2cb8ee5d3b0b5f14161b9ead032a875452895b7ace82b59c4f01487b78ba4947",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/rules-explainer.md",
+      "bytes": 5371,
+      "sha256": "3b2a8c0b5eaab8fdc7ce1bcba77964a97712c42501f50b6ecac6891c1a64ca25",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/voice-profile.md",
+      "bytes": 3675,
+      "sha256": "6b09950701ad583362e73123c937c9578afae81f214a12d70995f4fab65b08b3",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-interviewer/SKILL.md",
+      "bytes": 9786,
+      "sha256": "3d00afd3a32e76e7d8bf9949836fce8b595c65863ec5a0595129b196e0e303cb",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-interviewer/references/question-bank.md",
+      "bytes": 4433,
+      "sha256": "eebde9772408326129a1cc98b8431034292bb58bd451ab494c58dad5c465ef9b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/SKILL.md",
+      "bytes": 17115,
+      "sha256": "74f0e0057f1bde140465024c5eff570564a66ddc9757eb46bd52542582198bc2",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/algorithm-heuristics.md",
+      "bytes": 114,
+      "sha256": "52f2508ad1374bc8c5a021bcd4d6fa78a927822ad60bd2896656d7b8abebb0d1",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/hook-formulas.md",
+      "bytes": 100,
+      "sha256": "3140a869ea0857039fbb12a11bb5e418d7ee8f49e7315afddcb6507bc214f0de",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/humanizer-checklist.md",
+      "bytes": 6504,
+      "sha256": "36340062a0c8d119fae3da31923a6d1791cf7b6819f0cb263d95426a3e9290d8",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/pair-mode.md",
+      "bytes": 2632,
+      "sha256": "914816fb112148fb313ffd18ca95511833a2f5fd5cd031b0c41c2670c746a272",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/reach-caveats-2026.md",
+      "bytes": 2169,
+      "sha256": "c5a715e0f32e5adfe4b9c77806b57bdc7d1b9a2f605d8ff0b31a5f94986bfa64",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/source-grounding.md",
+      "bytes": 4095,
+      "sha256": "5bb6283ed08c00f42ae6dfbfcfddebc57f50292034d1415ae9467ff104193681",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/SKILL.md",
+      "bytes": 6369,
+      "sha256": "2f38bb61549f194ecd27fd02aca1cb9176bf2de1bb388e514aad37fe61b1a8ea",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/about-section-templates.md",
+      "bytes": 2717,
+      "sha256": "61d20273275e75409652ffc7f13affe6c572eee400a2c5298605c1b0a7c6aa0c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/banner-photo-specs.md",
+      "bytes": 2245,
+      "sha256": "918c60044be5f3ac555fb411e052f389738cbab8623c20ca39bf23275e0b07ea",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/experience-skills-rules.md",
+      "bytes": 4045,
+      "sha256": "9dd685a08f59e306fa1ec58b68d2f727407fe6f42f36aab2bd45ff5cb4210282",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/featured-section-playbook.md",
+      "bytes": 3125,
+      "sha256": "ef3209ad7177bab98b497b877297dcc988a01351ab021f4d4bbc656168d68976",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/profile-headline-formulas.md",
+      "bytes": 2296,
+      "sha256": "8307154ec1c8a5b8eeb9dddd367a3e6d98711a3d9c8a095621dc21dfd5781e3d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/SKILL.md",
+      "bytes": 15770,
+      "sha256": "ec7100a9c93a50daf3f1f9b03f6d3a0c527fae7487519b0744dc8baca52c81fa",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/examples.md",
+      "bytes": 1322,
+      "sha256": "6cfc52ab82628d6b0840fd0854ad4592fa1d270bc591ae7c083c0b8bd20d6b34",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/filtering-rules.md",
+      "bytes": 2666,
+      "sha256": "06238bd00828b4fddbb24e859015d8de8b982e88489f0188bf980991e7ecda38",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/reply-templates.md",
+      "bytes": 2297,
+      "sha256": "6892fbd90ab2b5ff15e18f49587cc64aab347cb12328abc23bb5996063911ab7",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/threading-rules.md",
+      "bytes": 2930,
+      "sha256": "f4fd5974a5e9639bbd31bbc1af5e067aa24fc40f71441e2d325b50eefba504cf",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-repurposer/SKILL.md",
+      "bytes": 7739,
+      "sha256": "5034031d3db3a2ccd965ce1ab16d60e7aa3f6233aa003195b086a5800b01221b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/SKILL.md",
+      "bytes": 6429,
+      "sha256": "a9eb720a804a0ebd5e5f3c4006376bf6949e6b7e44fbf8a4aa1eba2847a1f5f8",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/references/output-spec.md",
+      "bytes": 1219,
+      "sha256": "462d8f001365c3a28ca4668e3adf3dadbc953ab97cf66033c1da845573fbc260",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/references/thread-timing.md",
+      "bytes": 3572,
+      "sha256": "7ad105f964a8e06df292d36ade7cab5087ea36ef7f32fa7d1bc23f34871f8ee9",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/fixtures/apify_comments.json",
+      "bytes": 7788,
+      "sha256": "a3ebadfbe668bf42bffc0b9df7b781c812911c9178ee343271395fe9c629195b",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/apify_engagers.json",
+      "bytes": 1100,
+      "sha256": "546f36ae40df5dba6148e2e24a73077cca643f1c18d4975855f75b3b5918bcb3",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/apify_post.json",
+      "bytes": 2659,
+      "sha256": "967c228c3210b0b1ffc140f4dd3391d59f561994b9b75adbf6992a5e3495315e",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/apify_profile_comments.json",
+      "bytes": 7230,
+      "sha256": "782ef56f0b7658e77b5160b668f9bf092a2eab613eef8b6d54676b2b3e5ba53b",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/engagers_pricing_post.json",
+      "bytes": 2485,
+      "sha256": "3cb25ba68598020d0572f0561c4806072689f78a42443d1479c228e9b5539954",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/publora_get_post.json",
+      "bytes": 1850,
+      "sha256": "8fab7cc3e9492aee33eb1ce7b1f5bb30264e6d5ff6917849532d5687ebf4fc9e",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/fixtures/publora_platform_limits.json",
+      "bytes": 965,
+      "sha256": "b435092b7781efe9328a0ade2badd344f13b72ce472e52bdd57cf6323a500ee1",
+      "disposition": "recorded observations/people data; inventory only, not redistributed"
+    },
+    {
+      "path": "tests/test_author_memory.py",
+      "bytes": 27617,
+      "sha256": "ce8a4093ecce8d121ceb2090ade7b1bbe2f55725a1ae839d007605e3ee5d0545",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_client_behaviour.py",
+      "bytes": 21014,
+      "sha256": "4a21ffdcf667ce00b1848478c5d21f4ee49fea24665ef22acbaf6ee693af0c8b",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_detector_tool.py",
+      "bytes": 6245,
+      "sha256": "7bc55681d11dd51ca1bd4ed5ed2f3bbaac65621c06c2a8fb68df9c067342cc07",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_eval_runner.py",
+      "bytes": 2312,
+      "sha256": "a77796405de4758735d311af6706691611a06bcc510ce21e8d739bb20f6bcd0c",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_instruction_integrity.py",
+      "bytes": 19050,
+      "sha256": "122e3d5aacf7bc27944495b4afa2ed24af36b60600ea16cdbb93ed32fa692abf",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_mcp_read_layer.py",
+      "bytes": 6657,
+      "sha256": "e8ff64cc3397e23fbc765efe319a76eecf755b557ae8fb92b7bd84daf99fc3b7",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_memory.py",
+      "bytes": 10686,
+      "sha256": "ca2548814c3f26a740206130db6fbba494fcc86eaca538a4e663fefa92bfab64",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_pixfaro_client.py",
+      "bytes": 6871,
+      "sha256": "6a388687de54e111d66e4989fbd24b7dccedd06de92dafaf100560ce428ca1b7",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_publora_shapes.py",
+      "bytes": 4680,
+      "sha256": "ec9ef7c7fe77ab5b8c3dc1ffa8cd61c78ba2ef90b3946ce3e37a99fbd8c0de40",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_response_shapes.py",
+      "bytes": 11841,
+      "sha256": "0e8f247b46a2db6dde2d54375965ec22a340da5ca02d9653ea798021227cc576",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_rules_loaded.py",
+      "bytes": 5046,
+      "sha256": "6730874e5a04f28681a1718587c11d47ef59ecea7979040c4f2ce1143712a6f7",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_security_boundaries.py",
+      "bytes": 7147,
+      "sha256": "a86fdc7e998335f233156c33fe814f2eca301ff237acaddebcf879e567d4186d",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_skill_contracts.py",
+      "bytes": 5182,
+      "sha256": "1500729e0eb429a8c8c55450ef6d892ec0d010267ed46d0682ace5639e9ad849",
+      "disposition": "preserved as inert text"
+    },
+    {
+      "path": "tests/test_text_encoding.py",
+      "bytes": 4960,
+      "sha256": "d222e868ac9efd3b4ee25289d1a1a93e33c93d3bb152d6da647f13487fa079fa",
+      "disposition": "preserved as inert text"
+    }
+  ]
+}

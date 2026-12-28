@@ -1,0 +1,2798 @@
+{
+  "sha": "690673a8f3a35af334ce5b816dce40d533bad9fe",
+  "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/690673a8f3a35af334ce5b816dce40d533bad9fe",
+  "tree": [
+    {
+      "path": ".agents",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "01f04b099f62273c5482ecd21cd2899fa168e398",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/01f04b099f62273c5482ecd21cd2899fa168e398"
+    },
+    {
+      "path": ".agents/plugins",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a93271c330b573188a8eb5da41eb4d89df5c84b",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/2a93271c330b573188a8eb5da41eb4d89df5c84b"
+    },
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "052e19772dc1512ba21e9403beda481bb2764d81",
+      "size": 401,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/052e19772dc1512ba21e9403beda481bb2764d81"
+    },
+    {
+      "path": ".claude-plugin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4f2b675ef4cb733301a1aef4865db6ad792cba7",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/e4f2b675ef4cb733301a1aef4865db6ad792cba7"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fe907482ff066dddbcceeedcd9fde8d148fa7ad",
+      "size": 1776,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5fe907482ff066dddbcceeedcd9fde8d148fa7ad"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a54d57c118444485c44ffd502c532595a956198",
+      "size": 841,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9a54d57c118444485c44ffd502c532595a956198"
+    },
+    {
+      "path": ".claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3b42e125671f4802228cdb2630746270551c1bd7",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/3b42e125671f4802228cdb2630746270551c1bd7"
+    },
+    {
+      "path": ".claude/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c5cfc14aa057c33ffbe71288581ce00925a1208",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/2c5cfc14aa057c33ffbe71288581ce00925a1208"
+    },
+    {
+      "path": ".claude/skills/linkedin-comment-drafter",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "6d4ac410bb0e0b6c27b2484c241a7a1f92722db5",
+      "size": 37,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6d4ac410bb0e0b6c27b2484c241a7a1f92722db5"
+    },
+    {
+      "path": ".claude/skills/linkedin-content-planner",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "c84d2935af3431cd685ca6194f8db953d0fbdd14",
+      "size": 37,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c84d2935af3431cd685ca6194f8db953d0fbdd14"
+    },
+    {
+      "path": ".claude/skills/linkedin-employee-advocacy",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "becb73f8451aaa94f138ff0478892145e18c2461",
+      "size": 39,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/becb73f8451aaa94f138ff0478892145e18c2461"
+    },
+    {
+      "path": ".claude/skills/linkedin-engager-analytics",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "88902e9f75a62440943e5d4171e372e3b6e52ee6",
+      "size": 39,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/88902e9f75a62440943e5d4171e372e3b6e52ee6"
+    },
+    {
+      "path": ".claude/skills/linkedin-hook-extractor",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "85f89fd4e511bc6d6853b9ba70968544badbf70f",
+      "size": 36,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/85f89fd4e511bc6d6853b9ba70968544badbf70f"
+    },
+    {
+      "path": ".claude/skills/linkedin-humanizer",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "4f1e86ab41d73ac94c57067dcc6e876473be6791",
+      "size": 31,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4f1e86ab41d73ac94c57067dcc6e876473be6791"
+    },
+    {
+      "path": ".claude/skills/linkedin-interviewer",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "5fd526bea46be5190361dc13f52f07452d7e25d0",
+      "size": 33,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5fd526bea46be5190361dc13f52f07452d7e25d0"
+    },
+    {
+      "path": ".claude/skills/linkedin-post-writer",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "f03f24b2e6a52ce8f4fe162f3ec191e45caed2ea",
+      "size": 33,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f03f24b2e6a52ce8f4fe162f3ec191e45caed2ea"
+    },
+    {
+      "path": ".claude/skills/linkedin-profile-optimizer",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "a2dc1fe4723145d36ab0ff597e1d4a5dbe323a2b",
+      "size": 39,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a2dc1fe4723145d36ab0ff597e1d4a5dbe323a2b"
+    },
+    {
+      "path": ".claude/skills/linkedin-reply-handler",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "d46a166f7d76407e765b43b5241fe286d60bbf20",
+      "size": 35,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d46a166f7d76407e765b43b5241fe286d60bbf20"
+    },
+    {
+      "path": ".claude/skills/linkedin-repurposer",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "83504836749e8b5f08282f529f87ab4cf1e0f18f",
+      "size": 32,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/83504836749e8b5f08282f529f87ab4cf1e0f18f"
+    },
+    {
+      "path": ".claude/skills/linkedin-thread-monitor",
+      "mode": "120000",
+      "type": "blob",
+      "sha": "31021e46890e5b08259d2e71af04974a7b8b8042",
+      "size": 36,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/31021e46890e5b08259d2e71af04974a7b8b8042"
+    },
+    {
+      "path": ".codex-marketplace",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "25c89af21b5090344deb991ea293ccb78a798adf",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/25c89af21b5090344deb991ea293ccb78a798adf"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b93f39e44022f1e19a00a3e13b4f5cc37f3f94a9",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/b93f39e44022f1e19a00a3e13b4f5cc37f3f94a9"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.codex-plugin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc31b8008ef6540df9bffb7d6eb268204f2d42c8",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/cc31b8008ef6540df9bffb7d6eb268204f2d42c8"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.codex-plugin/plugin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63431be3e87cde040694f67a7e3764d9c2143c33",
+      "size": 1785,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/63431be3e87cde040694f67a7e3764d9c2143c33"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.codexignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be0e0042d5456dd97710ac4da512d6af14658b5b",
+      "size": 100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be0e0042d5456dd97710ac4da512d6af14658b5b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7360afe6139d07ee62aa068c2cf3678fd58e926",
+      "size": 4334,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e7360afe6139d07ee62aa068c2cf3678fd58e926"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6170859542913d403316ed4556e43d6f31d97512",
+      "size": 1070,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6170859542913d403316ed4556e43d6f31d97512"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5935b1f8d8fe7d7667b8c4da6d72b39a8054054a",
+      "size": 33155,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5935b1f8d8fe7d7667b8c4da6d72b39a8054054a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b03b816cb79411d0425c1f7888f68dba5a65362",
+      "size": 2707,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1b03b816cb79411d0425c1f7888f68dba5a65362"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7201831ca274b02b4c0f334140f575a07e06024b",
+      "size": 5200,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7201831ca274b02b4c0f334140f575a07e06024b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "29ffa847b2e34f46319b573a7cdf90a7790cbe4f",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/29ffa847b2e34f46319b573a7cdf90a7790cbe4f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/assets/icon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b390916c5d5ce62494f096e51b9f4aed85505b60",
+      "size": 768,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b390916c5d5ce62494f096e51b9f4aed85505b60"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/assets/linkedin-skills-hero.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b21c22709c119db6522ccabd6c05f7676268a6bb",
+      "size": 812604,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b21c22709c119db6522ccabd6c05f7676268a6bb"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be112aa0103cb642cc09c93672db971b7cb514c3",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/be112aa0103cb642cc09c93672db971b7cb514c3"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60e8811fd97a14734d6e51959e8ea7f08584fd62",
+      "size": 2035,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/60e8811fd97a14734d6e51959e8ea7f08584fd62"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072b4a2cce96b21e18a6e0dd0a6d4f10060e1c18",
+      "size": 4188,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/072b4a2cce96b21e18a6e0dd0a6d4f10060e1c18"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/apify_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d619403849c40172dc8f5d3bd3d17fee7ca72099",
+      "size": 15885,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d619403849c40172dc8f5d3bd3d17fee7ca72099"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/approval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7add9ca5bd9f7514bc76f2873c6781f6c6aa46e5",
+      "size": 1736,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7add9ca5bd9f7514bc76f2873c6781f6c6aa46e5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/backend_selector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2920945550373ef88f7d12825759ea44c2ce810",
+      "size": 35899,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e2920945550373ef88f7d12825759ea44c2ce810"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/grounding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "568a17b1dd3860379ab9801ebc1e1572219cfec6",
+      "size": 6013,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/568a17b1dd3860379ab9801ebc1e1572219cfec6"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b439cf3d3e00d468bc88a0ed9f8d1e0f60401f6",
+      "size": 10225,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4b439cf3d3e00d468bc88a0ed9f8d1e0f60401f6"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd685f59b61b33b50224dc5ee80eb8977ebc9375",
+      "size": 21400,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bd685f59b61b33b50224dc5ee80eb8977ebc9375"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/pixfaro_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a730aab9dee69b15ff2214fe9746345fd7b1add",
+      "size": 15883,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4a730aab9dee69b15ff2214fe9746345fd7b1add"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/publora_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0364afbc4cb16ef906a02bae81a5d204b1f9000e",
+      "size": 14443,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0364afbc4cb16ef906a02bae81a5d204b1f9000e"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/url_parser.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab7047f2ffe6d4dfac6e33f91bab4428027fc10",
+      "size": 4473,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5ab7047f2ffe6d4dfac6e33f91bab4428027fc10"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/lib/voice_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7603f42a8c97377e587b696679159ccd300a5408",
+      "size": 5327,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7603f42a8c97377e587b696679159ccd300a5408"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb8131d9e46a3b9b3bd040ee4a69911f37e81cb7",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/fb8131d9e46a3b9b3bd040ee4a69911f37e81cb7"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "220fd0ea05c279a7b89c1fd1853fb4fd3f1f8907",
+      "size": 772,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/220fd0ea05c279a7b89c1fd1853fb4fd3f1f8907"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/choices.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efeb640621812d2a0af54cf8dddbbf5f844ee46f",
+      "size": 193,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/efeb640621812d2a0af54cf8dddbbf5f844ee46f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/gold",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7984c5589faeb153a5bbcf977e978e8f96059812",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7984c5589faeb153a5bbcf977e978e8f96059812"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/gold/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "757b50794f92061a4722ad23c44084232ff95505",
+      "size": 465,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/757b50794f92061a4722ad23c44084232ff95505"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4f47649900c6f3525a9a4d4412b8e27970c48a",
+      "size": 181,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fb4f47649900c6f3525a9a4d4412b8e27970c48a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/memory.example/rubric.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13f2d83ddb868977339479dc7bee18958db336a3",
+      "size": 648,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/13f2d83ddb868977339479dc7bee18958db336a3"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "acaccbaf3484a45a7bc9bf0ef49d9a14eb6958dd",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/acaccbaf3484a45a7bc9bf0ef49d9a14eb6958dd"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/algorithm-heuristics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "984a93e7d291bc9675b27e232a7d974d5fbd2a4c",
+      "size": 8429,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/984a93e7d291bc9675b27e232a7d974d5fbd2a4c"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/engagement-metrics-taxonomy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0344d7522d5af577939e499f2852f8ce000b22f6",
+      "size": 2680,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0344d7522d5af577939e499f2852f8ce000b22f6"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/founder-topics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ae8b6bce29cbed8a7301365b9bbcc23c48f6d3d",
+      "size": 14523,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6ae8b6bce29cbed8a7301365b9bbcc23c48f6d3d"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/hook-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a030a6449796600b13762067584a0b9ef6efb73d",
+      "size": 40431,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a030a6449796600b13762067584a0b9ef6efb73d"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/industry-benchmarks.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b5ee00eea25fe7d90cedb9849c8d1f8e77ac1f2",
+      "size": 3805,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3b5ee00eea25fe7d90cedb9849c8d1f8e77ac1f2"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/mcp-read-layer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6186bf5a342ba6cb7e13cd54618ac5143adac73",
+      "size": 8009,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b6186bf5a342ba6cb7e13cd54618ac5143adac73"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/memory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "689e51a11aa0d113bae79a35ea9b8c5c0bee9520",
+      "size": 7427,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/689e51a11aa0d113bae79a35ea9b8c5c0bee9520"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/operating-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f183217419f15a89757d9877f2f95dca4f4e4214",
+      "size": 6503,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f183217419f15a89757d9877f2f95dca4f4e4214"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/precedence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cca93b5584cc509d4c03975de0c067d898c41c8f",
+      "size": 5887,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/cca93b5584cc509d4c03975de0c067d898c41c8f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/story-bank.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f41ff10bb367fb7a2bce5d25211a79ec1b98a66f",
+      "size": 3596,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f41ff10bb367fb7a2bce5d25211a79ec1b98a66f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/untrusted-content.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a0b2bb0bb589ab1fd0b90c8b8aaae5727414ffe",
+      "size": 3101,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6a0b2bb0bb589ab1fd0b90c8b8aaae5727414ffe"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/voice-profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be3bf5f55b99dd32c98e6340b4868a24b9e8a7da",
+      "size": 3008,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be3bf5f55b99dd32c98e6340b4868a24b9e8a7da"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/references/voice-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c288ca1e197d762aef564174c6c432c472a13787",
+      "size": 2775,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c288ca1e197d762aef564174c6c432c472a13787"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/requirements-lock.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac55ccfc471e6f1b7aa8ccf19e12b522531e7f5",
+      "size": 238,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3ac55ccfc471e6f1b7aa8ccf19e12b522531e7f5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b807189237e3fead52360693a3425f5c7bc1914",
+      "size": 38,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9b807189237e3fead52360693a3425f5c7bc1914"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dfded2377797b99ff9f413c74c2b846cd35280cf",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/dfded2377797b99ff9f413c74c2b846cd35280cf"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_actor_inputs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95dc57b630ceed5fffb1e67267fe8fabde268a81",
+      "size": 5936,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/95dc57b630ceed5fffb1e67267fe8fabde268a81"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d5608f68d5b935a5632063fdc50a124370a999a8",
+      "size": 15162,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d5608f68d5b935a5632063fdc50a124370a999a8"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_frontmatter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a319f6761f46a5f2462866110ab63541437ba6eb",
+      "size": 3856,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a319f6761f46a5f2462866110ab63541437ba6eb"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/check_no_secrets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bc0a9d2e7c7322798f6d92966939a05cec2dcff",
+      "size": 4899,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7bc0a9d2e7c7322798f6d92966939a05cec2dcff"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e89e6301f1a342673e1b72c0a2c32ed5260890b",
+      "size": 4439,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1e89e6301f1a342673e1b72c0a2c32ed5260890b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70dd5c37211d1ed5ce96e3e8e99b3edf79ff48ee",
+      "size": 3585,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/70dd5c37211d1ed5ce96e3e8e99b3edf79ff48ee"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/post_comment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5560f52f645e7f2694d5b85611ce9d7aa8a76f01",
+      "size": 3015,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5560f52f645e7f2694d5b85611ce9d7aa8a76f01"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/schedule_post.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eede47697d92d40fbe31477389b3ae0d64d53125",
+      "size": 4459,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/eede47697d92d40fbe31477389b3ae0d64d53125"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/selftest.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3d5b9f1450463f19ee988d960fa583bbe2f85234",
+      "size": 24655,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3d5b9f1450463f19ee988d960fa583bbe2f85234"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/scripts/voice_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a9ff81f229bcfa412faff1a8724ae22e631ad35",
+      "size": 2491,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5a9ff81f229bcfa412faff1a8724ae22e631ad35"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3c583c7e10285c36a3a9d2f909776b2d94ad3c9",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/a3c583c7e10285c36a3a9d2f909776b2d94ad3c9"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3dd475f262df06106cff5ff8872a60f9a025b391",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/3dd475f262df06106cff5ff8872a60f9a025b391"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f51cfc55038393d0fda9bc114659f84f85b7b1b",
+      "size": 10249,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3f51cfc55038393d0fda9bc114659f84f85b7b1b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7df1ce33a4749de7b706021a33d152d55d578380",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7df1ce33a4749de7b706021a33d152d55d578380"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/comment-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca472dfdbd1625a114358fb22411423edc8dbf44",
+      "size": 7855,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ca472dfdbd1625a114358fb22411423edc8dbf44"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "652599689f8bdece018f0c185f3b2e949312ed5f",
+      "size": 433,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/652599689f8bdece018f0c185f3b2e949312ed5f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-comment-drafter/references/voice-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef79307936b49cfa6c1978e01f3c4d80a5b2e14",
+      "size": 96,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6ef79307936b49cfa6c1978e01f3c4d80a5b2e14"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dcabb81eb27ae5a1b29d678f3d709dfaba9ff3fb",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/dcabb81eb27ae5a1b29d678f3d709dfaba9ff3fb"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3a89a60ecf3ae7fe3e30aa5ac1f991bfa5fd1da",
+      "size": 9460,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d3a89a60ecf3ae7fe3e30aa5ac1f991bfa5fd1da"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "62cb21ef95db7d0583fcd2f6fc01755946a99674",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/62cb21ef95db7d0583fcd2f6fc01755946a99674"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/references/example-plan-week.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a3f0f00c2658f84bf63ffbba1f0e5295431afd",
+      "size": 5166,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/98a3f0f00c2658f84bf63ffbba1f0e5295431afd"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-content-planner/references/pillars-framework.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff66c4e3ce4f063f683ce04dfec31d8c6317a76b",
+      "size": 9636,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ff66c4e3ce4f063f683ce04dfec31d8c6317a76b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "326be0e5a4084c3c2ef20c54994ab3b0aa007455",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/326be0e5a4084c3c2ef20c54994ab3b0aa007455"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27a30c6c9dd271102113eace74303f473ebea3dc",
+      "size": 6697,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/27a30c6c9dd271102113eace74303f473ebea3dc"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4363c747e6efa3b0c22c5ad37ceaf2bbafddb7ed",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/4363c747e6efa3b0c22c5ad37ceaf2bbafddb7ed"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/advocacy-principles.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31b533b3f4669ede46617710e4a9336b6b77cd0e",
+      "size": 3564,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/31b533b3f4669ede46617710e4a9336b6b77cd0e"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/governance-playbook.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d031a2a30843413050dedcd88fa42a1ba07e31b5",
+      "size": 5482,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d031a2a30843413050dedcd88fa42a1ba07e31b5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-employee-advocacy/references/team-cadence-matrix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "901fd3534d55aa810c8c01b334fc3b48cdb66f1f",
+      "size": 3788,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/901fd3534d55aa810c8c01b334fc3b48cdb66f1f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "780ed7eb8a71a005b41aa6076cde56cf463dbc60",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/780ed7eb8a71a005b41aa6076cde56cf463dbc60"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95b44ae73170ae593dc8a985c9bfa8e584942fd8",
+      "size": 7751,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/95b44ae73170ae593dc8a985c9bfa8e584942fd8"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "28280f26c41da483042521d0e53f64117753c92a",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/28280f26c41da483042521d0e53f64117753c92a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-engager-analytics/references/output-spec.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05f3a1e495904b5f90a318e513da782a670f5393",
+      "size": 2100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/05f3a1e495904b5f90a318e513da782a670f5393"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "700239a1c870d6abe6fc7d5b27417faf41a445cf",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/700239a1c870d6abe6fc7d5b27417faf41a445cf"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2569a3f95af573548aa2549c13090a050cd882d",
+      "size": 5320,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e2569a3f95af573548aa2549c13090a050cd882d"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c6c9f99064e86df58fc2b3394834213bb436a40",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/6c6c9f99064e86df58fc2b3394834213bb436a40"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/references/classification-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dcc25d14e641e1b2a1c7dc22880ee00fbfd7cc2",
+      "size": 3381,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4dcc25d14e641e1b2a1c7dc22880ee00fbfd7cc2"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-hook-extractor/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e6097e247b6d1ef16bcb62a1f2862f87586602b",
+      "size": 959,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1e6097e247b6d1ef16bcb62a1f2862f87586602b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bcfc344a7ebe1907231689295c5d908ceb21c5aa",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/bcfc344a7ebe1907231689295c5d908ceb21c5aa"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8ccacbd7118e78916d4de04bba026ecb54f8b6f",
+      "size": 19671,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c8ccacbd7118e78916d4de04bba026ecb54f8b6f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b6abdc35a410a38d378291a5b5f7cc7bfc87395",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/5b6abdc35a410a38d378291a5b5f7cc7bfc87395"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-ai-tells.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ad20e29c430102184ffe23707fe25b1d74e548c",
+      "size": 11884,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1ad20e29c430102184ffe23707fe25b1d74e548c"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-checklist.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2013e9eb59c66a66aaf3be323b9810c2e908049a",
+      "size": 3951,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/2013e9eb59c66a66aaf3be323b9810c2e908049a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/audit-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6190b68bc0ee5bf5fdddcda159fc71af639e939",
+      "size": 452,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b6190b68bc0ee5bf5fdddcda159fc71af639e939"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/detector-list.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f19530e5d148a297d087a4c035247ee23d93096b",
+      "size": 6227,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f19530e5d148a297d087a4c035247ee23d93096b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/emoji-patterns.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a8f16f9f18d0d9cf99e88caa946b973d7811d91",
+      "size": 3845,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9a8f16f9f18d0d9cf99e88caa946b973d7811d91"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5831812b2ca6b494f18e030354d06dac1066b599",
+      "size": 1441,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5831812b2ca6b494f18e030354d06dac1066b599"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/rules-explainer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f474143ff8c94289e45e9a7f68bfa13fc189fa8",
+      "size": 15137,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4f474143ff8c94289e45e9a7f68bfa13fc189fa8"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/scrub-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665316a794fbc551c764574c7fafd0341e1d7458",
+      "size": 27676,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/665316a794fbc551c764574c7fafd0341e1d7458"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/tier-rationale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f97ff80e6480e95ab09b32cf33775b4faefb46c",
+      "size": 17700,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6f97ff80e6480e95ab09b32cf33775b4faefb46c"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/v3-changes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab9ae814cfeee70cd7ac5a604e5758b779358c5",
+      "size": 3232,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5ab9ae814cfeee70cd7ac5a604e5758b779358c5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/references/voice-fingerprint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e1f1ea651b83a6dffe2104b96b5fed9248d466a",
+      "size": 5434,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4e1f1ea651b83a6dffe2104b96b5fed9248d466a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9fabb16273a0a53678e345f6fc8c5822fe7fff59",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/9fabb16273a0a53678e345f6fc8c5822fe7fff59"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts/detectors.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86ca3bb8fb9f23d0cbad1936be8a0be5f8524862",
+      "size": 428,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/86ca3bb8fb9f23d0cbad1936be8a0be5f8524862"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/scripts/test_detectors.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "984768ef9ebc57810acc6ded97273562c7928cb0",
+      "size": 13315,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/984768ef9ebc57810acc6ded97273562c7928cb0"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "39f3aaa3a95d287067197c5d02e46e0fffbb1cf0",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/39f3aaa3a95d287067197c5d02e46e0fffbb1cf0"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/detector-tester.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4179316755f68519144485109f1d6e6074c79ff8",
+      "size": 6148,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4179316755f68519144485109f1d6e6074c79ff8"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/emoji-detector.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "972088aee7dd2cab83efb92d48bca26307c24d22",
+      "size": 3993,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/972088aee7dd2cab83efb92d48bca26307c24d22"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/illustration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f328071ec5c17cd5a0c0c3a7aa1bf737890ac90",
+      "size": 7875,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9f328071ec5c17cd5a0c0c3a7aa1bf737890ac90"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/judge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e297db1e158d8c79624e3bd711e87875cfed316a",
+      "size": 4345,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e297db1e158d8c79624e3bd711e87875cfed316a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/learn-from-edits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a861606eea55fb27022b5d22345d854c948d54c1",
+      "size": 3432,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a861606eea55fb27022b5d22345d854c948d54c1"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/post-audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a329a3f0d3a1f33e12af56bdfbd3e6557141604",
+      "size": 4974,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0a329a3f0d3a1f33e12af56bdfbd3e6557141604"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/rubric-setup.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb382a97a5ca541060d1de5ecb51b180ff576f8a",
+      "size": 4311,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bb382a97a5ca541060d1de5ecb51b180ff576f8a"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/rules-explainer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254bedba6af7b45d13d547cb357e6755a73a55ca",
+      "size": 5371,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/254bedba6af7b45d13d547cb357e6755a73a55ca"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-humanizer/sub-skills/voice-profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bab673f1278a43bd3215adfb806cd2c75119bd6",
+      "size": 3675,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6bab673f1278a43bd3215adfb806cd2c75119bd6"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cc6bb92ef2515606babdbf0d5334dc74d816ef9",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/5cc6bb92ef2515606babdbf0d5334dc74d816ef9"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf03a9da668eb64536aff3c7b9c31e3128c8a380",
+      "size": 9786,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bf03a9da668eb64536aff3c7b9c31e3128c8a380"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7498dec4213e7c7bf322942aa051a156069a0f77",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7498dec4213e7c7bf322942aa051a156069a0f77"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-interviewer/references/question-bank.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1612c504a70f144fc36fe60a6c5936b834eb820",
+      "size": 4433,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a1612c504a70f144fc36fe60a6c5936b834eb820"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "699711532c9ae561673214deec3915919b295505",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/699711532c9ae561673214deec3915919b295505"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e2311ac9aceb774fe9bdf4a9cb94a452f4337b",
+      "size": 17115,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c9e2311ac9aceb774fe9bdf4a9cb94a452f4337b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb420d1c01672c5a463f5a91fa1e04fdca66f516",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/bb420d1c01672c5a463f5a91fa1e04fdca66f516"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/algorithm-heuristics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4113cb4c7d3d0590cd2f3522d259e19ef1bca2f",
+      "size": 114,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a4113cb4c7d3d0590cd2f3522d259e19ef1bca2f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/hook-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0120c2419828acef280b09d6ae3b6aeccb04e28b",
+      "size": 100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0120c2419828acef280b09d6ae3b6aeccb04e28b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/humanizer-checklist.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22d11797b0b409d82da496b70f8de479b429c4b5",
+      "size": 6504,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/22d11797b0b409d82da496b70f8de479b429c4b5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/pair-mode.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbec81bcc886d355a68aca98471d559458a54151",
+      "size": 2632,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/dbec81bcc886d355a68aca98471d559458a54151"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/reach-caveats-2026.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d086975fb5c1f35b891ff459a64c8d4e7088e231",
+      "size": 2169,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d086975fb5c1f35b891ff459a64c8d4e7088e231"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-post-writer/references/source-grounding.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1ea58bd8e7cbe40c022109ecd4832383c1b4c5",
+      "size": 4095,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ad1ea58bd8e7cbe40c022109ecd4832383c1b4c5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce3b6831dd4ad5fe3aa9c36de72d1d1bb4c97e44",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/ce3b6831dd4ad5fe3aa9c36de72d1d1bb4c97e44"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe378adb628b65cd2ff2edd490dfd253097abfc0",
+      "size": 6369,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fe378adb628b65cd2ff2edd490dfd253097abfc0"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2e1e5bcbe00c6269319e1b759791cca01ed2e553",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/2e1e5bcbe00c6269319e1b759791cca01ed2e553"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/about-section-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "344c6758c1f8a7310083a76d5920cbb9fecb4583",
+      "size": 2717,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/344c6758c1f8a7310083a76d5920cbb9fecb4583"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/banner-photo-specs.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96aee7883fa4d652b30d6ba6fac2b8b9db80e74b",
+      "size": 2245,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/96aee7883fa4d652b30d6ba6fac2b8b9db80e74b"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/experience-skills-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd0e4336a061e67a30053c7804ed1b61fd797c79",
+      "size": 4045,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/dd0e4336a061e67a30053c7804ed1b61fd797c79"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/featured-section-playbook.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fff60bd8ea61413e140ef770963f47e2dd7ce6ab",
+      "size": 3125,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fff60bd8ea61413e140ef770963f47e2dd7ce6ab"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-profile-optimizer/references/profile-headline-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b744c839dbd079737cbcd81dfc50926f2897b79e",
+      "size": 2296,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b744c839dbd079737cbcd81dfc50926f2897b79e"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "634f3bd59b124b4d64133b5e2103de06680f0e68",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/634f3bd59b124b4d64133b5e2103de06680f0e68"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41e9eeb034b629ba0608e3d81ad4f4476bf46e4c",
+      "size": 15770,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/41e9eeb034b629ba0608e3d81ad4f4476bf46e4c"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4384ec124847e919465d0425515375b8b688c277",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/4384ec124847e919465d0425515375b8b688c277"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4779adf61a3f380bac9495d5833a71107f3c9263",
+      "size": 1322,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4779adf61a3f380bac9495d5833a71107f3c9263"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/filtering-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1abc73f5cd031c44dd9969ffc5e6d1bd80515449",
+      "size": 2666,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1abc73f5cd031c44dd9969ffc5e6d1bd80515449"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/reply-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be42c26312bca14413b2c5994eb36f8f3cb3aef0",
+      "size": 2297,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be42c26312bca14413b2c5994eb36f8f3cb3aef0"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-reply-handler/references/threading-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b12a77f189ac0f0714225d500a6d948263bfed72",
+      "size": 2930,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b12a77f189ac0f0714225d500a6d948263bfed72"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-repurposer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "59160a8fc6a5ce1f7aef7e9747f799cbda5d17f3",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/59160a8fc6a5ce1f7aef7e9747f799cbda5d17f3"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-repurposer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c2cc1364ce40d62c2ac1e16b8a13de2b6a796e5",
+      "size": 7739,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1c2cc1364ce40d62c2ac1e16b8a13de2b6a796e5"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cdcb6934ee9d1f36ad90c5eedec7574266a860ea",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/cdcb6934ee9d1f36ad90c5eedec7574266a860ea"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd1fab653165c29e4602b45a00972e0d651cd64c",
+      "size": 6429,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bd1fab653165c29e4602b45a00972e0d651cd64c"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24178fb63606e09fde375807628f2d96b32d673f",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/24178fb63606e09fde375807628f2d96b32d673f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/references/output-spec.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14ea1a144bb60ee158b5de6976bc12bd8980300f",
+      "size": 1219,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/14ea1a144bb60ee158b5de6976bc12bd8980300f"
+    },
+    {
+      "path": ".codex-marketplace/linkedin-skills/skills/linkedin-thread-monitor/references/thread-timing.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00211dfbaacd410857d7523b4e891d41d4d1f6fd",
+      "size": 3572,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/00211dfbaacd410857d7523b4e891d41d4d1f6fd"
+    },
+    {
+      "path": ".codex-plugin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc31b8008ef6540df9bffb7d6eb268204f2d42c8",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/cc31b8008ef6540df9bffb7d6eb268204f2d42c8"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63431be3e87cde040694f67a7e3764d9c2143c33",
+      "size": 1785,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/63431be3e87cde040694f67a7e3764d9c2143c33"
+    },
+    {
+      "path": ".codexignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be0e0042d5456dd97710ac4da512d6af14658b5b",
+      "size": 100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be0e0042d5456dd97710ac4da512d6af14658b5b"
+    },
+    {
+      "path": ".env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7360afe6139d07ee62aa068c2cf3678fd58e926",
+      "size": 4334,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e7360afe6139d07ee62aa068c2cf3678fd58e926"
+    },
+    {
+      "path": ".github",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1e599d8b7b0058ee8a64b13173863a917a70fee2",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/1e599d8b7b0058ee8a64b13173863a917a70fee2"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "645c171aad40d7fb10be706f385db00e0d898e48",
+      "size": 205,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/645c171aad40d7fb10be706f385db00e0d898e48"
+    },
+    {
+      "path": ".github/workflows",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "28ef186edf3d2cafffbd86c4978eafe95c49542f",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/28ef186edf3d2cafffbd86c4978eafe95c49542f"
+    },
+    {
+      "path": ".github/workflows/hol-plugin-scanner.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e45670731eb1fdee0d365e98726ef05f6c015be2",
+      "size": 614,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e45670731eb1fdee0d365e98726ef05f6c015be2"
+    },
+    {
+      "path": ".github/workflows/verify-references.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c0cdea4c502e08ac4ec937f7873461d428b0f5c",
+      "size": 1354,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9c0cdea4c502e08ac4ec937f7873461d428b0f5c"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5beed4b02eb5d6c6fa1bca2ca4bb1867793db2fc",
+      "size": 580,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5beed4b02eb5d6c6fa1bca2ca4bb1867793db2fc"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b80bc120a0883ce5fc000c5035f11b3763dc1a3",
+      "size": 11038,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4b80bc120a0883ce5fc000c5035f11b3763dc1a3"
+    },
+    {
+      "path": "CLAUDE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "caf797a36887b0357543a86e40015ea387ea46e0",
+      "size": 13500,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/caf797a36887b0357543a86e40015ea387ea46e0"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6170859542913d403316ed4556e43d6f31d97512",
+      "size": 1070,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6170859542913d403316ed4556e43d6f31d97512"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5935b1f8d8fe7d7667b8c4da6d72b39a8054054a",
+      "size": 33155,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5935b1f8d8fe7d7667b8c4da6d72b39a8054054a"
+    },
+    {
+      "path": "SECURITY.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b03b816cb79411d0425c1f7888f68dba5a65362",
+      "size": 2707,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1b03b816cb79411d0425c1f7888f68dba5a65362"
+    },
+    {
+      "path": "SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7201831ca274b02b4c0f334140f575a07e06024b",
+      "size": 5200,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7201831ca274b02b4c0f334140f575a07e06024b"
+    },
+    {
+      "path": "assets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "29ffa847b2e34f46319b573a7cdf90a7790cbe4f",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/29ffa847b2e34f46319b573a7cdf90a7790cbe4f"
+    },
+    {
+      "path": "assets/icon.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b390916c5d5ce62494f096e51b9f4aed85505b60",
+      "size": 768,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b390916c5d5ce62494f096e51b9f4aed85505b60"
+    },
+    {
+      "path": "assets/linkedin-skills-hero.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b21c22709c119db6522ccabd6c05f7676268a6bb",
+      "size": 812604,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b21c22709c119db6522ccabd6c05f7676268a6bb"
+    },
+    {
+      "path": "evals",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c272b5665da39aeebf839cce4467f24af234183",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/6c272b5665da39aeebf839cce4467f24af234183"
+    },
+    {
+      "path": "evals/plugin_cases.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41016c8135ee5ad6fdd6d6e46b3c666f32e538a3",
+      "size": 3693,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/41016c8135ee5ad6fdd6d6e46b3c666f32e538a3"
+    },
+    {
+      "path": "evals/plugin_evals.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f719ebe85f0f64ef7cfb27f0dfb9b5af441d500",
+      "size": 8902,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7f719ebe85f0f64ef7cfb27f0dfb9b5af441d500"
+    },
+    {
+      "path": "evals/run_evals.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a407c7c170d20f124afff936c146d1f1c3723be8",
+      "size": 34833,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a407c7c170d20f124afff936c146d1f1c3723be8"
+    },
+    {
+      "path": "evals/runs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "622a8793f05ddd7df2cbcda694592fabe54686df",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/622a8793f05ddd7df2cbcda694592fabe54686df"
+    },
+    {
+      "path": "evals/runs/2026-11-30-voice-rubric",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "632d4b8f13667f0fbfdb45d36112f57db1c48064",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/632d4b8f13667f0fbfdb45d36112f57db1c48064"
+    },
+    {
+      "path": "evals/runs/2026-11-30-voice-rubric/grading.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e11325acbb5284be234e3d31b942718aa7973c2",
+      "size": 1794,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/2e11325acbb5284be234e3d31b942718aa7973c2"
+    },
+    {
+      "path": "evals/runs/2026-12-04-engager-icp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a513e6f257e341c19f51c2a6aa12f65f7b412b3",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/2a513e6f257e341c19f51c2a6aa12f65f7b412b3"
+    },
+    {
+      "path": "evals/runs/2026-12-04-engager-icp/grading.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec5a5a344f4f18c053fa44d40118d28dbbdf8408",
+      "size": 2932,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ec5a5a344f4f18c053fa44d40118d28dbbdf8408"
+    },
+    {
+      "path": "lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "be112aa0103cb642cc09c93672db971b7cb514c3",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/be112aa0103cb642cc09c93672db971b7cb514c3"
+    },
+    {
+      "path": "lib/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60e8811fd97a14734d6e51959e8ea7f08584fd62",
+      "size": 2035,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/60e8811fd97a14734d6e51959e8ea7f08584fd62"
+    },
+    {
+      "path": "lib/_env.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "072b4a2cce96b21e18a6e0dd0a6d4f10060e1c18",
+      "size": 4188,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/072b4a2cce96b21e18a6e0dd0a6d4f10060e1c18"
+    },
+    {
+      "path": "lib/apify_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d619403849c40172dc8f5d3bd3d17fee7ca72099",
+      "size": 15885,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d619403849c40172dc8f5d3bd3d17fee7ca72099"
+    },
+    {
+      "path": "lib/approval.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7add9ca5bd9f7514bc76f2873c6781f6c6aa46e5",
+      "size": 1736,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7add9ca5bd9f7514bc76f2873c6781f6c6aa46e5"
+    },
+    {
+      "path": "lib/backend_selector.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2920945550373ef88f7d12825759ea44c2ce810",
+      "size": 35899,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e2920945550373ef88f7d12825759ea44c2ce810"
+    },
+    {
+      "path": "lib/grounding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "568a17b1dd3860379ab9801ebc1e1572219cfec6",
+      "size": 6013,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/568a17b1dd3860379ab9801ebc1e1572219cfec6"
+    },
+    {
+      "path": "lib/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b439cf3d3e00d468bc88a0ed9f8d1e0f60401f6",
+      "size": 10225,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4b439cf3d3e00d468bc88a0ed9f8d1e0f60401f6"
+    },
+    {
+      "path": "lib/memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd685f59b61b33b50224dc5ee80eb8977ebc9375",
+      "size": 21400,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bd685f59b61b33b50224dc5ee80eb8977ebc9375"
+    },
+    {
+      "path": "lib/pixfaro_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a730aab9dee69b15ff2214fe9746345fd7b1add",
+      "size": 15883,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4a730aab9dee69b15ff2214fe9746345fd7b1add"
+    },
+    {
+      "path": "lib/publora_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0364afbc4cb16ef906a02bae81a5d204b1f9000e",
+      "size": 14443,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0364afbc4cb16ef906a02bae81a5d204b1f9000e"
+    },
+    {
+      "path": "lib/url_parser.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab7047f2ffe6d4dfac6e33f91bab4428027fc10",
+      "size": 4473,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5ab7047f2ffe6d4dfac6e33f91bab4428027fc10"
+    },
+    {
+      "path": "lib/voice_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7603f42a8c97377e587b696679159ccd300a5408",
+      "size": 5327,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7603f42a8c97377e587b696679159ccd300a5408"
+    },
+    {
+      "path": "memory.example",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb8131d9e46a3b9b3bd040ee4a69911f37e81cb7",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/fb8131d9e46a3b9b3bd040ee4a69911f37e81cb7"
+    },
+    {
+      "path": "memory.example/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "220fd0ea05c279a7b89c1fd1853fb4fd3f1f8907",
+      "size": 772,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/220fd0ea05c279a7b89c1fd1853fb4fd3f1f8907"
+    },
+    {
+      "path": "memory.example/choices.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efeb640621812d2a0af54cf8dddbbf5f844ee46f",
+      "size": 193,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/efeb640621812d2a0af54cf8dddbbf5f844ee46f"
+    },
+    {
+      "path": "memory.example/gold",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7984c5589faeb153a5bbcf977e978e8f96059812",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7984c5589faeb153a5bbcf977e978e8f96059812"
+    },
+    {
+      "path": "memory.example/gold/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "757b50794f92061a4722ad23c44084232ff95505",
+      "size": 465,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/757b50794f92061a4722ad23c44084232ff95505"
+    },
+    {
+      "path": "memory.example/profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4f47649900c6f3525a9a4d4412b8e27970c48a",
+      "size": 181,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fb4f47649900c6f3525a9a4d4412b8e27970c48a"
+    },
+    {
+      "path": "memory.example/rubric.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13f2d83ddb868977339479dc7bee18958db336a3",
+      "size": 648,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/13f2d83ddb868977339479dc7bee18958db336a3"
+    },
+    {
+      "path": "references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "acaccbaf3484a45a7bc9bf0ef49d9a14eb6958dd",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/acaccbaf3484a45a7bc9bf0ef49d9a14eb6958dd"
+    },
+    {
+      "path": "references/algorithm-heuristics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "984a93e7d291bc9675b27e232a7d974d5fbd2a4c",
+      "size": 8429,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/984a93e7d291bc9675b27e232a7d974d5fbd2a4c"
+    },
+    {
+      "path": "references/engagement-metrics-taxonomy.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0344d7522d5af577939e499f2852f8ce000b22f6",
+      "size": 2680,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0344d7522d5af577939e499f2852f8ce000b22f6"
+    },
+    {
+      "path": "references/founder-topics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ae8b6bce29cbed8a7301365b9bbcc23c48f6d3d",
+      "size": 14523,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6ae8b6bce29cbed8a7301365b9bbcc23c48f6d3d"
+    },
+    {
+      "path": "references/hook-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a030a6449796600b13762067584a0b9ef6efb73d",
+      "size": 40431,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a030a6449796600b13762067584a0b9ef6efb73d"
+    },
+    {
+      "path": "references/industry-benchmarks.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b5ee00eea25fe7d90cedb9849c8d1f8e77ac1f2",
+      "size": 3805,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3b5ee00eea25fe7d90cedb9849c8d1f8e77ac1f2"
+    },
+    {
+      "path": "references/mcp-read-layer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6186bf5a342ba6cb7e13cd54618ac5143adac73",
+      "size": 8009,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b6186bf5a342ba6cb7e13cd54618ac5143adac73"
+    },
+    {
+      "path": "references/memory.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "689e51a11aa0d113bae79a35ea9b8c5c0bee9520",
+      "size": 7427,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/689e51a11aa0d113bae79a35ea9b8c5c0bee9520"
+    },
+    {
+      "path": "references/operating-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f183217419f15a89757d9877f2f95dca4f4e4214",
+      "size": 6503,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f183217419f15a89757d9877f2f95dca4f4e4214"
+    },
+    {
+      "path": "references/precedence.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cca93b5584cc509d4c03975de0c067d898c41c8f",
+      "size": 5887,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/cca93b5584cc509d4c03975de0c067d898c41c8f"
+    },
+    {
+      "path": "references/story-bank.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f41ff10bb367fb7a2bce5d25211a79ec1b98a66f",
+      "size": 3596,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f41ff10bb367fb7a2bce5d25211a79ec1b98a66f"
+    },
+    {
+      "path": "references/untrusted-content.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a0b2bb0bb589ab1fd0b90c8b8aaae5727414ffe",
+      "size": 3101,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6a0b2bb0bb589ab1fd0b90c8b8aaae5727414ffe"
+    },
+    {
+      "path": "references/voice-profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be3bf5f55b99dd32c98e6340b4868a24b9e8a7da",
+      "size": 3008,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be3bf5f55b99dd32c98e6340b4868a24b9e8a7da"
+    },
+    {
+      "path": "references/voice-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c288ca1e197d762aef564174c6c432c472a13787",
+      "size": 2775,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c288ca1e197d762aef564174c6c432c472a13787"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6110db7fd55b0182367d0697ee83f4ffed487226",
+      "size": 443,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6110db7fd55b0182367d0697ee83f4ffed487226"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ac55ccfc471e6f1b7aa8ccf19e12b522531e7f5",
+      "size": 238,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3ac55ccfc471e6f1b7aa8ccf19e12b522531e7f5"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b807189237e3fead52360693a3425f5c7bc1914",
+      "size": 38,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9b807189237e3fead52360693a3425f5c7bc1914"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b3574773258998ac019640e6b2863e91cbf6b05a",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/b3574773258998ac019640e6b2863e91cbf6b05a"
+    },
+    {
+      "path": "scripts/check_actor_inputs.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95dc57b630ceed5fffb1e67267fe8fabde268a81",
+      "size": 5936,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/95dc57b630ceed5fffb1e67267fe8fabde268a81"
+    },
+    {
+      "path": "scripts/check_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d5608f68d5b935a5632063fdc50a124370a999a8",
+      "size": 15162,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d5608f68d5b935a5632063fdc50a124370a999a8"
+    },
+    {
+      "path": "scripts/check_frontmatter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a319f6761f46a5f2462866110ab63541437ba6eb",
+      "size": 3856,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a319f6761f46a5f2462866110ab63541437ba6eb"
+    },
+    {
+      "path": "scripts/check_markdown_references.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da62e5a685f223ad217269a798d64eaa1f3afa66",
+      "size": 1743,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/da62e5a685f223ad217269a798d64eaa1f3afa66"
+    },
+    {
+      "path": "scripts/check_no_secrets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7bc0a9d2e7c7322798f6d92966939a05cec2dcff",
+      "size": 4899,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7bc0a9d2e7c7322798f6d92966939a05cec2dcff"
+    },
+    {
+      "path": "scripts/judge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e89e6301f1a342673e1b72c0a2c32ed5260890b",
+      "size": 4439,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1e89e6301f1a342673e1b72c0a2c32ed5260890b"
+    },
+    {
+      "path": "scripts/memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70dd5c37211d1ed5ce96e3e8e99b3edf79ff48ee",
+      "size": 3585,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/70dd5c37211d1ed5ce96e3e8e99b3edf79ff48ee"
+    },
+    {
+      "path": "scripts/post_comment.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5560f52f645e7f2694d5b85611ce9d7aa8a76f01",
+      "size": 3015,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5560f52f645e7f2694d5b85611ce9d7aa8a76f01"
+    },
+    {
+      "path": "scripts/schedule_post.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eede47697d92d40fbe31477389b3ae0d64d53125",
+      "size": 4459,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/eede47697d92d40fbe31477389b3ae0d64d53125"
+    },
+    {
+      "path": "scripts/selftest.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3d5b9f1450463f19ee988d960fa583bbe2f85234",
+      "size": 24655,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3d5b9f1450463f19ee988d960fa583bbe2f85234"
+    },
+    {
+      "path": "scripts/sync_codex_marketplace.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc8e0537c8664ff5840f58426280d09c941b5e78",
+      "size": 4337,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bc8e0537c8664ff5840f58426280d09c941b5e78"
+    },
+    {
+      "path": "scripts/voice_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a9ff81f229bcfa412faff1a8724ae22e631ad35",
+      "size": 2491,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5a9ff81f229bcfa412faff1a8724ae22e631ad35"
+    },
+    {
+      "path": "skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3c583c7e10285c36a3a9d2f909776b2d94ad3c9",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/a3c583c7e10285c36a3a9d2f909776b2d94ad3c9"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3dd475f262df06106cff5ff8872a60f9a025b391",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/3dd475f262df06106cff5ff8872a60f9a025b391"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f51cfc55038393d0fda9bc114659f84f85b7b1b",
+      "size": 10249,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3f51cfc55038393d0fda9bc114659f84f85b7b1b"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7df1ce33a4749de7b706021a33d152d55d578380",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7df1ce33a4749de7b706021a33d152d55d578380"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/comment-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca472dfdbd1625a114358fb22411423edc8dbf44",
+      "size": 7855,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ca472dfdbd1625a114358fb22411423edc8dbf44"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "652599689f8bdece018f0c185f3b2e949312ed5f",
+      "size": 433,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/652599689f8bdece018f0c185f3b2e949312ed5f"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/references/voice-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ef79307936b49cfa6c1978e01f3c4d80a5b2e14",
+      "size": 96,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6ef79307936b49cfa6c1978e01f3c4d80a5b2e14"
+    },
+    {
+      "path": "skills/linkedin-content-planner",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dcabb81eb27ae5a1b29d678f3d709dfaba9ff3fb",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/dcabb81eb27ae5a1b29d678f3d709dfaba9ff3fb"
+    },
+    {
+      "path": "skills/linkedin-content-planner/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3a89a60ecf3ae7fe3e30aa5ac1f991bfa5fd1da",
+      "size": 9460,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d3a89a60ecf3ae7fe3e30aa5ac1f991bfa5fd1da"
+    },
+    {
+      "path": "skills/linkedin-content-planner/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "62cb21ef95db7d0583fcd2f6fc01755946a99674",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/62cb21ef95db7d0583fcd2f6fc01755946a99674"
+    },
+    {
+      "path": "skills/linkedin-content-planner/references/example-plan-week.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98a3f0f00c2658f84bf63ffbba1f0e5295431afd",
+      "size": 5166,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/98a3f0f00c2658f84bf63ffbba1f0e5295431afd"
+    },
+    {
+      "path": "skills/linkedin-content-planner/references/pillars-framework.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff66c4e3ce4f063f683ce04dfec31d8c6317a76b",
+      "size": 9636,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ff66c4e3ce4f063f683ce04dfec31d8c6317a76b"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "326be0e5a4084c3c2ef20c54994ab3b0aa007455",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/326be0e5a4084c3c2ef20c54994ab3b0aa007455"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27a30c6c9dd271102113eace74303f473ebea3dc",
+      "size": 6697,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/27a30c6c9dd271102113eace74303f473ebea3dc"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4363c747e6efa3b0c22c5ad37ceaf2bbafddb7ed",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/4363c747e6efa3b0c22c5ad37ceaf2bbafddb7ed"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/advocacy-principles.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31b533b3f4669ede46617710e4a9336b6b77cd0e",
+      "size": 3564,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/31b533b3f4669ede46617710e4a9336b6b77cd0e"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/governance-playbook.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d031a2a30843413050dedcd88fa42a1ba07e31b5",
+      "size": 5482,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d031a2a30843413050dedcd88fa42a1ba07e31b5"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/references/team-cadence-matrix.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "901fd3534d55aa810c8c01b334fc3b48cdb66f1f",
+      "size": 3788,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/901fd3534d55aa810c8c01b334fc3b48cdb66f1f"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "780ed7eb8a71a005b41aa6076cde56cf463dbc60",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/780ed7eb8a71a005b41aa6076cde56cf463dbc60"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95b44ae73170ae593dc8a985c9bfa8e584942fd8",
+      "size": 7751,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/95b44ae73170ae593dc8a985c9bfa8e584942fd8"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "28280f26c41da483042521d0e53f64117753c92a",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/28280f26c41da483042521d0e53f64117753c92a"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/references/output-spec.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05f3a1e495904b5f90a318e513da782a670f5393",
+      "size": 2100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/05f3a1e495904b5f90a318e513da782a670f5393"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "700239a1c870d6abe6fc7d5b27417faf41a445cf",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/700239a1c870d6abe6fc7d5b27417faf41a445cf"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2569a3f95af573548aa2549c13090a050cd882d",
+      "size": 5320,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e2569a3f95af573548aa2549c13090a050cd882d"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6c6c9f99064e86df58fc2b3394834213bb436a40",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/6c6c9f99064e86df58fc2b3394834213bb436a40"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/references/classification-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4dcc25d14e641e1b2a1c7dc22880ee00fbfd7cc2",
+      "size": 3381,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4dcc25d14e641e1b2a1c7dc22880ee00fbfd7cc2"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e6097e247b6d1ef16bcb62a1f2862f87586602b",
+      "size": 959,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1e6097e247b6d1ef16bcb62a1f2862f87586602b"
+    },
+    {
+      "path": "skills/linkedin-humanizer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bcfc344a7ebe1907231689295c5d908ceb21c5aa",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/bcfc344a7ebe1907231689295c5d908ceb21c5aa"
+    },
+    {
+      "path": "skills/linkedin-humanizer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8ccacbd7118e78916d4de04bba026ecb54f8b6f",
+      "size": 19671,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c8ccacbd7118e78916d4de04bba026ecb54f8b6f"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5b6abdc35a410a38d378291a5b5f7cc7bfc87395",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/5b6abdc35a410a38d378291a5b5f7cc7bfc87395"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-ai-tells.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ad20e29c430102184ffe23707fe25b1d74e548c",
+      "size": 11884,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1ad20e29c430102184ffe23707fe25b1d74e548c"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-checklist.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2013e9eb59c66a66aaf3be323b9810c2e908049a",
+      "size": 3951,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/2013e9eb59c66a66aaf3be323b9810c2e908049a"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/audit-examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6190b68bc0ee5bf5fdddcda159fc71af639e939",
+      "size": 452,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b6190b68bc0ee5bf5fdddcda159fc71af639e939"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/detector-list.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f19530e5d148a297d087a4c035247ee23d93096b",
+      "size": 6227,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f19530e5d148a297d087a4c035247ee23d93096b"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/emoji-patterns.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a8f16f9f18d0d9cf99e88caa946b973d7811d91",
+      "size": 3845,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9a8f16f9f18d0d9cf99e88caa946b973d7811d91"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5831812b2ca6b494f18e030354d06dac1066b599",
+      "size": 1441,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5831812b2ca6b494f18e030354d06dac1066b599"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/rules-explainer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f474143ff8c94289e45e9a7f68bfa13fc189fa8",
+      "size": 15137,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4f474143ff8c94289e45e9a7f68bfa13fc189fa8"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/scrub-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665316a794fbc551c764574c7fafd0341e1d7458",
+      "size": 27676,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/665316a794fbc551c764574c7fafd0341e1d7458"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/tier-rationale.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f97ff80e6480e95ab09b32cf33775b4faefb46c",
+      "size": 17700,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6f97ff80e6480e95ab09b32cf33775b4faefb46c"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/v3-changes.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab9ae814cfeee70cd7ac5a604e5758b779358c5",
+      "size": 3232,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/5ab9ae814cfeee70cd7ac5a604e5758b779358c5"
+    },
+    {
+      "path": "skills/linkedin-humanizer/references/voice-fingerprint.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e1f1ea651b83a6dffe2104b96b5fed9248d466a",
+      "size": 5434,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4e1f1ea651b83a6dffe2104b96b5fed9248d466a"
+    },
+    {
+      "path": "skills/linkedin-humanizer/scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9fabb16273a0a53678e345f6fc8c5822fe7fff59",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/9fabb16273a0a53678e345f6fc8c5822fe7fff59"
+    },
+    {
+      "path": "skills/linkedin-humanizer/scripts/detectors.env.example",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86ca3bb8fb9f23d0cbad1936be8a0be5f8524862",
+      "size": 428,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/86ca3bb8fb9f23d0cbad1936be8a0be5f8524862"
+    },
+    {
+      "path": "skills/linkedin-humanizer/scripts/test_detectors.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "984768ef9ebc57810acc6ded97273562c7928cb0",
+      "size": 13315,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/984768ef9ebc57810acc6ded97273562c7928cb0"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "39f3aaa3a95d287067197c5d02e46e0fffbb1cf0",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/39f3aaa3a95d287067197c5d02e46e0fffbb1cf0"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/detector-tester.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4179316755f68519144485109f1d6e6074c79ff8",
+      "size": 6148,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4179316755f68519144485109f1d6e6074c79ff8"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/emoji-detector.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "972088aee7dd2cab83efb92d48bca26307c24d22",
+      "size": 3993,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/972088aee7dd2cab83efb92d48bca26307c24d22"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/illustration.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f328071ec5c17cd5a0c0c3a7aa1bf737890ac90",
+      "size": 7875,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9f328071ec5c17cd5a0c0c3a7aa1bf737890ac90"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/judge.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e297db1e158d8c79624e3bd711e87875cfed316a",
+      "size": 4345,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/e297db1e158d8c79624e3bd711e87875cfed316a"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/learn-from-edits.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a861606eea55fb27022b5d22345d854c948d54c1",
+      "size": 3432,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a861606eea55fb27022b5d22345d854c948d54c1"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/post-audit.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a329a3f0d3a1f33e12af56bdfbd3e6557141604",
+      "size": 4974,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0a329a3f0d3a1f33e12af56bdfbd3e6557141604"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/rubric-setup.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb382a97a5ca541060d1de5ecb51b180ff576f8a",
+      "size": 4311,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bb382a97a5ca541060d1de5ecb51b180ff576f8a"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/rules-explainer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "254bedba6af7b45d13d547cb357e6755a73a55ca",
+      "size": 5371,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/254bedba6af7b45d13d547cb357e6755a73a55ca"
+    },
+    {
+      "path": "skills/linkedin-humanizer/sub-skills/voice-profile.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bab673f1278a43bd3215adfb806cd2c75119bd6",
+      "size": 3675,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/6bab673f1278a43bd3215adfb806cd2c75119bd6"
+    },
+    {
+      "path": "skills/linkedin-interviewer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5cc6bb92ef2515606babdbf0d5334dc74d816ef9",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/5cc6bb92ef2515606babdbf0d5334dc74d816ef9"
+    },
+    {
+      "path": "skills/linkedin-interviewer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bf03a9da668eb64536aff3c7b9c31e3128c8a380",
+      "size": 9786,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bf03a9da668eb64536aff3c7b9c31e3128c8a380"
+    },
+    {
+      "path": "skills/linkedin-interviewer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7498dec4213e7c7bf322942aa051a156069a0f77",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/7498dec4213e7c7bf322942aa051a156069a0f77"
+    },
+    {
+      "path": "skills/linkedin-interviewer/references/question-bank.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1612c504a70f144fc36fe60a6c5936b834eb820",
+      "size": 4433,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a1612c504a70f144fc36fe60a6c5936b834eb820"
+    },
+    {
+      "path": "skills/linkedin-post-writer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "699711532c9ae561673214deec3915919b295505",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/699711532c9ae561673214deec3915919b295505"
+    },
+    {
+      "path": "skills/linkedin-post-writer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9e2311ac9aceb774fe9bdf4a9cb94a452f4337b",
+      "size": 17115,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/c9e2311ac9aceb774fe9bdf4a9cb94a452f4337b"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb420d1c01672c5a463f5a91fa1e04fdca66f516",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/bb420d1c01672c5a463f5a91fa1e04fdca66f516"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/algorithm-heuristics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4113cb4c7d3d0590cd2f3522d259e19ef1bca2f",
+      "size": 114,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a4113cb4c7d3d0590cd2f3522d259e19ef1bca2f"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/hook-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0120c2419828acef280b09d6ae3b6aeccb04e28b",
+      "size": 100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/0120c2419828acef280b09d6ae3b6aeccb04e28b"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/humanizer-checklist.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "22d11797b0b409d82da496b70f8de479b429c4b5",
+      "size": 6504,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/22d11797b0b409d82da496b70f8de479b429c4b5"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/pair-mode.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbec81bcc886d355a68aca98471d559458a54151",
+      "size": 2632,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/dbec81bcc886d355a68aca98471d559458a54151"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/reach-caveats-2026.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d086975fb5c1f35b891ff459a64c8d4e7088e231",
+      "size": 2169,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d086975fb5c1f35b891ff459a64c8d4e7088e231"
+    },
+    {
+      "path": "skills/linkedin-post-writer/references/source-grounding.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1ea58bd8e7cbe40c022109ecd4832383c1b4c5",
+      "size": 4095,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/ad1ea58bd8e7cbe40c022109ecd4832383c1b4c5"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce3b6831dd4ad5fe3aa9c36de72d1d1bb4c97e44",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/ce3b6831dd4ad5fe3aa9c36de72d1d1bb4c97e44"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe378adb628b65cd2ff2edd490dfd253097abfc0",
+      "size": 6369,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fe378adb628b65cd2ff2edd490dfd253097abfc0"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2e1e5bcbe00c6269319e1b759791cca01ed2e553",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/2e1e5bcbe00c6269319e1b759791cca01ed2e553"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/about-section-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "344c6758c1f8a7310083a76d5920cbb9fecb4583",
+      "size": 2717,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/344c6758c1f8a7310083a76d5920cbb9fecb4583"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/banner-photo-specs.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "96aee7883fa4d652b30d6ba6fac2b8b9db80e74b",
+      "size": 2245,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/96aee7883fa4d652b30d6ba6fac2b8b9db80e74b"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/experience-skills-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd0e4336a061e67a30053c7804ed1b61fd797c79",
+      "size": 4045,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/dd0e4336a061e67a30053c7804ed1b61fd797c79"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/featured-section-playbook.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fff60bd8ea61413e140ef770963f47e2dd7ce6ab",
+      "size": 3125,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/fff60bd8ea61413e140ef770963f47e2dd7ce6ab"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/references/profile-headline-formulas.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b744c839dbd079737cbcd81dfc50926f2897b79e",
+      "size": 2296,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b744c839dbd079737cbcd81dfc50926f2897b79e"
+    },
+    {
+      "path": "skills/linkedin-reply-handler",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "634f3bd59b124b4d64133b5e2103de06680f0e68",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/634f3bd59b124b4d64133b5e2103de06680f0e68"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41e9eeb034b629ba0608e3d81ad4f4476bf46e4c",
+      "size": 15770,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/41e9eeb034b629ba0608e3d81ad4f4476bf46e4c"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4384ec124847e919465d0425515375b8b688c277",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/4384ec124847e919465d0425515375b8b688c277"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/examples.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4779adf61a3f380bac9495d5833a71107f3c9263",
+      "size": 1322,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/4779adf61a3f380bac9495d5833a71107f3c9263"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/filtering-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1abc73f5cd031c44dd9969ffc5e6d1bd80515449",
+      "size": 2666,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1abc73f5cd031c44dd9969ffc5e6d1bd80515449"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/reply-templates.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be42c26312bca14413b2c5994eb36f8f3cb3aef0",
+      "size": 2297,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/be42c26312bca14413b2c5994eb36f8f3cb3aef0"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/references/threading-rules.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b12a77f189ac0f0714225d500a6d948263bfed72",
+      "size": 2930,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b12a77f189ac0f0714225d500a6d948263bfed72"
+    },
+    {
+      "path": "skills/linkedin-repurposer",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "59160a8fc6a5ce1f7aef7e9747f799cbda5d17f3",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/59160a8fc6a5ce1f7aef7e9747f799cbda5d17f3"
+    },
+    {
+      "path": "skills/linkedin-repurposer/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c2cc1364ce40d62c2ac1e16b8a13de2b6a796e5",
+      "size": 7739,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/1c2cc1364ce40d62c2ac1e16b8a13de2b6a796e5"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cdcb6934ee9d1f36ad90c5eedec7574266a860ea",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/cdcb6934ee9d1f36ad90c5eedec7574266a860ea"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/SKILL.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd1fab653165c29e4602b45a00972e0d651cd64c",
+      "size": 6429,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/bd1fab653165c29e4602b45a00972e0d651cd64c"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/references",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "24178fb63606e09fde375807628f2d96b32d673f",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/24178fb63606e09fde375807628f2d96b32d673f"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/references/output-spec.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14ea1a144bb60ee158b5de6976bc12bd8980300f",
+      "size": 1219,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/14ea1a144bb60ee158b5de6976bc12bd8980300f"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/references/thread-timing.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00211dfbaacd410857d7523b4e891d41d4d1f6fd",
+      "size": 3572,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/00211dfbaacd410857d7523b4e891d41d4d1f6fd"
+    },
+    {
+      "path": "tests",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb1518455c6044d478b9752262b1cf10e0efc4e8",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/fb1518455c6044d478b9752262b1cf10e0efc4e8"
+    },
+    {
+      "path": "tests/fixtures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b90ccc6f2e71535eaca320a89d702a61f240b263",
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/trees/b90ccc6f2e71535eaca320a89d702a61f240b263"
+    },
+    {
+      "path": "tests/fixtures/apify_comments.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d48c37728b859b59b4b217f9116e9ce0fae70f8",
+      "size": 7788,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7d48c37728b859b59b4b217f9116e9ce0fae70f8"
+    },
+    {
+      "path": "tests/fixtures/apify_engagers.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0b84195dcf24f412c868a21fd2497eaa34bb222",
+      "size": 1100,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f0b84195dcf24f412c868a21fd2497eaa34bb222"
+    },
+    {
+      "path": "tests/fixtures/apify_post.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72b9a940d5856d6cfc898a78bb407f634bfc24ad",
+      "size": 2659,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/72b9a940d5856d6cfc898a78bb407f634bfc24ad"
+    },
+    {
+      "path": "tests/fixtures/apify_profile_comments.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa9aa8acd099d5b3973ecf28952b3ff8a4a47451",
+      "size": 7230,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/aa9aa8acd099d5b3973ecf28952b3ff8a4a47451"
+    },
+    {
+      "path": "tests/fixtures/engagers_pricing_post.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "970bfcb5bcd0b8b7161c7f109ac89aeaec457a50",
+      "size": 2485,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/970bfcb5bcd0b8b7161c7f109ac89aeaec457a50"
+    },
+    {
+      "path": "tests/fixtures/publora_get_post.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3917bcebe5fc2ef6429e6a697fd7612ccda98823",
+      "size": 1850,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/3917bcebe5fc2ef6429e6a697fd7612ccda98823"
+    },
+    {
+      "path": "tests/fixtures/publora_platform_limits.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7c872f96b4977c17a2353b00b3514941a3242a5b",
+      "size": 965,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/7c872f96b4977c17a2353b00b3514941a3242a5b"
+    },
+    {
+      "path": "tests/test_author_memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47cc70d685a6a1c4043929e63ac313097f6c6cca",
+      "size": 27617,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/47cc70d685a6a1c4043929e63ac313097f6c6cca"
+    },
+    {
+      "path": "tests/test_client_behaviour.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2e53d67e7c2dadc95c0fd5c101c0cad247f514b",
+      "size": 21014,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/f2e53d67e7c2dadc95c0fd5c101c0cad247f514b"
+    },
+    {
+      "path": "tests/test_detector_tool.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d48c86dc668a6e2392c126f4353668fd450ba652",
+      "size": 6245,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d48c86dc668a6e2392c126f4353668fd450ba652"
+    },
+    {
+      "path": "tests/test_eval_runner.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5f4384a8efec1de2687f34f18935dacf0eaf6ca",
+      "size": 2312,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/b5f4384a8efec1de2687f34f18935dacf0eaf6ca"
+    },
+    {
+      "path": "tests/test_instruction_integrity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "871d002b62ecd46928eafc453145a68ba3be2635",
+      "size": 19050,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/871d002b62ecd46928eafc453145a68ba3be2635"
+    },
+    {
+      "path": "tests/test_mcp_read_layer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9777be650f309e1df27ab7a1caa9e20c6002cc13",
+      "size": 6657,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9777be650f309e1df27ab7a1caa9e20c6002cc13"
+    },
+    {
+      "path": "tests/test_memory.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d834d54e635bd2542dd89df7cfae90607fced7ca",
+      "size": 10686,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d834d54e635bd2542dd89df7cfae90607fced7ca"
+    },
+    {
+      "path": "tests/test_pixfaro_client.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a03bb3129c6bc81e19b7b82e0c2e2d583ea5ff1b",
+      "size": 6871,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/a03bb3129c6bc81e19b7b82e0c2e2d583ea5ff1b"
+    },
+    {
+      "path": "tests/test_publora_shapes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7314c7bb19eb23554146b56c2271ee8b73dfe3b",
+      "size": 4680,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d7314c7bb19eb23554146b56c2271ee8b73dfe3b"
+    },
+    {
+      "path": "tests/test_response_shapes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d53898515cf1a60c010897fd4c28ba2e6a321bba",
+      "size": 11841,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/d53898515cf1a60c010897fd4c28ba2e6a321bba"
+    },
+    {
+      "path": "tests/test_rules_loaded.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "64fbaf22b848f2b055bf9ce54411b8840fa571ef",
+      "size": 5046,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/64fbaf22b848f2b055bf9ce54411b8840fa571ef"
+    },
+    {
+      "path": "tests/test_security_boundaries.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f237c45a5b48be78bc6d758a6b9a615c15275c9",
+      "size": 7147,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/9f237c45a5b48be78bc6d758a6b9a615c15275c9"
+    },
+    {
+      "path": "tests/test_skill_contracts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62547548e46cf980f5c2778ff569be442fadb56a",
+      "size": 5182,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/62547548e46cf980f5c2778ff569be442fadb56a"
+    },
+    {
+      "path": "tests/test_text_encoding.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46fdab626cc971febdc66ae89e6105a350a0ae03",
+      "size": 4960,
+      "url": "https://api.github.com/repos/sergebulaev/linkedin-skills/git/blobs/46fdab626cc971febdc66ae89e6105a350a0ae03"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,1359 @@
+{
+  "format_version": 1,
+  "audit_date": "2026-12-28",
+  "public_file_count": 191,
+  "public_paths": [
+    ".gitignore",
+    "CONTRIBUTING.md",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/BROWSER_UPLOAD_PLAN.md",
+    "docs/INTEGRATIONS.md",
+    "docs/PARITY.md",
+    "docs/PUBLICATION_AUDIT.md",
+    "docs/STUDY_REVIEW.md",
+    "docs/UPSTREAM_REVIEW.md",
+    "docs/USAGE.md",
+    "docs/VALIDATION.md",
+    "integrations/LICENSE",
+    "integrations/__init__.py",
+    "integrations/guard.py",
+    "integrations/host_adapters.py",
+    "integrations/lib/__init__.py",
+    "integrations/lib/_env.py",
+    "integrations/lib/apify_client.py",
+    "integrations/lib/approval.py",
+    "integrations/lib/backend_selector.py",
+    "integrations/lib/grounding.py",
+    "integrations/lib/judge.py",
+    "integrations/lib/memory.py",
+    "integrations/lib/pixfaro_client.py",
+    "integrations/lib/publora_client.py",
+    "integrations/lib/url_parser.py",
+    "integrations/lib/voice_stats.py",
+    "integrations/mcp_registry.py",
+    "integrations/transport.py",
+    "publication/public-file-manifest.json",
+    "references/EVIDENCE.md",
+    "references/EXPERIMENTS.md",
+    "references/HOOKS.md",
+    "references/ICT_PLAYBOOK.md",
+    "references/OPERATING_RULES.md",
+    "skills/linkedin-comment-drafter/SKILL.md",
+    "skills/linkedin-content-planner/SKILL.md",
+    "skills/linkedin-employee-advocacy/SKILL.md",
+    "skills/linkedin-engager-analytics/SKILL.md",
+    "skills/linkedin-hook-extractor/SKILL.md",
+    "skills/linkedin-humanizer/SKILL.md",
+    "skills/linkedin-interviewer/SKILL.md",
+    "skills/linkedin-post-writer/SKILL.md",
+    "skills/linkedin-profile-optimizer/SKILL.md",
+    "skills/linkedin-reply-handler/SKILL.md",
+    "skills/linkedin-repurposer/SKILL.md",
+    "skills/linkedin-thread-monitor/SKILL.md",
+    "tests/TEST_PLAN.md",
+    "tests/static_check.py",
+    "third_party/linkedin-skills-LICENSE",
+    "third_party/upstream-manifest.json",
+    "third_party/upstream-source/.agents/plugins/marketplace.json.txt",
+    "third_party/upstream-source/.claude-plugin/marketplace.json.txt",
+    "third_party/upstream-source/.claude-plugin/plugin.json.txt",
+    "third_party/upstream-source/.codex-plugin/plugin.json.txt",
+    "third_party/upstream-source/.codexignore.txt",
+    "third_party/upstream-source/.env.example.txt",
+    "third_party/upstream-source/.github/dependabot.yml.txt",
+    "third_party/upstream-source/.github/workflows/hol-plugin-scanner.yml.txt",
+    "third_party/upstream-source/.github/workflows/verify-references.yml.txt",
+    "third_party/upstream-source/.gitignore.txt",
+    "third_party/upstream-source/AGENTS.md.txt",
+    "third_party/upstream-source/CLAUDE.md.txt",
+    "third_party/upstream-source/LICENSE.txt",
+    "third_party/upstream-source/README.md.txt",
+    "third_party/upstream-source/SECURITY.md.txt",
+    "third_party/upstream-source/SKILL.md.txt",
+    "third_party/upstream-source/evals/plugin_cases.json.txt",
+    "third_party/upstream-source/evals/plugin_evals.py.txt",
+    "third_party/upstream-source/evals/run_evals.py.txt",
+    "third_party/upstream-source/lib/__init__.py.txt",
+    "third_party/upstream-source/lib/_env.py.txt",
+    "third_party/upstream-source/lib/apify_client.py.txt",
+    "third_party/upstream-source/lib/approval.py.txt",
+    "third_party/upstream-source/lib/backend_selector.py.txt",
+    "third_party/upstream-source/lib/grounding.py.txt",
+    "third_party/upstream-source/lib/judge.py.txt",
+    "third_party/upstream-source/lib/memory.py.txt",
+    "third_party/upstream-source/lib/pixfaro_client.py.txt",
+    "third_party/upstream-source/lib/publora_client.py.txt",
+    "third_party/upstream-source/lib/url_parser.py.txt",
+    "third_party/upstream-source/lib/voice_stats.py.txt",
+    "third_party/upstream-source/references/algorithm-heuristics.md.txt",
+    "third_party/upstream-source/references/engagement-metrics-taxonomy.md.txt",
+    "third_party/upstream-source/references/founder-topics.md.txt",
+    "third_party/upstream-source/references/hook-formulas.md.txt",
+    "third_party/upstream-source/references/industry-benchmarks.md.txt",
+    "third_party/upstream-source/references/mcp-read-layer.md.txt",
+    "third_party/upstream-source/references/memory.md.txt",
+    "third_party/upstream-source/references/operating-rules.md.txt",
+    "third_party/upstream-source/references/precedence.md.txt",
+    "third_party/upstream-source/references/story-bank.md.txt",
+    "third_party/upstream-source/references/untrusted-content.md.txt",
+    "third_party/upstream-source/references/voice-profile.md.txt",
+    "third_party/upstream-source/references/voice-rules.md.txt",
+    "third_party/upstream-source/requirements-dev.txt.txt",
+    "third_party/upstream-source/requirements-lock.txt.txt",
+    "third_party/upstream-source/requirements.txt.txt",
+    "third_party/upstream-source/scripts/check_actor_inputs.py.txt",
+    "third_party/upstream-source/scripts/check_config.py.txt",
+    "third_party/upstream-source/scripts/check_frontmatter.py.txt",
+    "third_party/upstream-source/scripts/check_markdown_references.py.txt",
+    "third_party/upstream-source/scripts/check_no_secrets.py.txt",
+    "third_party/upstream-source/scripts/judge.py.txt",
+    "third_party/upstream-source/scripts/memory.py.txt",
+    "third_party/upstream-source/scripts/post_comment.py.txt",
+    "third_party/upstream-source/scripts/schedule_post.py.txt",
+    "third_party/upstream-source/scripts/selftest.py.txt",
+    "third_party/upstream-source/scripts/sync_codex_marketplace.py.txt",
+    "third_party/upstream-source/scripts/voice_stats.py.txt",
+    "third_party/upstream-source/skills/linkedin-comment-drafter/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-comment-drafter/references/comment-templates.md.txt",
+    "third_party/upstream-source/skills/linkedin-comment-drafter/references/examples.md.txt",
+    "third_party/upstream-source/skills/linkedin-comment-drafter/references/voice-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-content-planner/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-content-planner/references/example-plan-week.md.txt",
+    "third_party/upstream-source/skills/linkedin-content-planner/references/pillars-framework.md.txt",
+    "third_party/upstream-source/skills/linkedin-employee-advocacy/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-employee-advocacy/references/advocacy-principles.md.txt",
+    "third_party/upstream-source/skills/linkedin-employee-advocacy/references/governance-playbook.md.txt",
+    "third_party/upstream-source/skills/linkedin-employee-advocacy/references/team-cadence-matrix.md.txt",
+    "third_party/upstream-source/skills/linkedin-engager-analytics/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-engager-analytics/references/output-spec.md.txt",
+    "third_party/upstream-source/skills/linkedin-hook-extractor/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-hook-extractor/references/classification-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-hook-extractor/references/examples.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/audit-ai-tells.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/audit-checklist.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/audit-examples.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/detector-list.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/emoji-patterns.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/examples.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/rules-explainer.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/scrub-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/tier-rationale.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/v3-changes.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/references/voice-fingerprint.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/scripts/detectors.env.example.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/scripts/test_detectors.py.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/detector-tester.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/emoji-detector.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/illustration.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/judge.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/learn-from-edits.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/post-audit.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/rubric-setup.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/rules-explainer.md.txt",
+    "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/voice-profile.md.txt",
+    "third_party/upstream-source/skills/linkedin-interviewer/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-interviewer/references/question-bank.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/algorithm-heuristics.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/hook-formulas.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/humanizer-checklist.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/pair-mode.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/reach-caveats-2026.md.txt",
+    "third_party/upstream-source/skills/linkedin-post-writer/references/source-grounding.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/references/about-section-templates.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/references/banner-photo-specs.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/references/experience-skills-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/references/featured-section-playbook.md.txt",
+    "third_party/upstream-source/skills/linkedin-profile-optimizer/references/profile-headline-formulas.md.txt",
+    "third_party/upstream-source/skills/linkedin-reply-handler/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-reply-handler/references/examples.md.txt",
+    "third_party/upstream-source/skills/linkedin-reply-handler/references/filtering-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-reply-handler/references/reply-templates.md.txt",
+    "third_party/upstream-source/skills/linkedin-reply-handler/references/threading-rules.md.txt",
+    "third_party/upstream-source/skills/linkedin-repurposer/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-thread-monitor/SKILL.md.txt",
+    "third_party/upstream-source/skills/linkedin-thread-monitor/references/output-spec.md.txt",
+    "third_party/upstream-source/skills/linkedin-thread-monitor/references/thread-timing.md.txt",
+    "third_party/upstream-source/tests/test_author_memory.py.txt",
+    "third_party/upstream-source/tests/test_client_behaviour.py.txt",
+    "third_party/upstream-source/tests/test_detector_tool.py.txt",
+    "third_party/upstream-source/tests/test_eval_runner.py.txt",
+    "third_party/upstream-source/tests/test_instruction_integrity.py.txt",
+    "third_party/upstream-source/tests/test_mcp_read_layer.py.txt",
+    "third_party/upstream-source/tests/test_memory.py.txt",
+    "third_party/upstream-source/tests/test_pixfaro_client.py.txt",
+    "third_party/upstream-source/tests/test_publora_shapes.py.txt",
+    "third_party/upstream-source/tests/test_response_shapes.py.txt",
+    "third_party/upstream-source/tests/test_rules_loaded.py.txt",
+    "third_party/upstream-source/tests/test_security_boundaries.py.txt",
+    "third_party/upstream-source/tests/test_skill_contracts.py.txt",
+    "third_party/upstream-source/tests/test_text_encoding.py.txt",
+    "third_party/upstream-tree.json"
+  ],
+  "manifest_self_hash": "Excluded to avoid recursive self-hashing; this manifest is itself included in public_paths and batch 01-core.",
+  "excluded_local_paths": [
+    ".git/",
+    ".publication-local/"
+  ],
+  "batches": [
+    {
+      "name": "01-core",
+      "files": 55
+    },
+    {
+      "name": "02-upstream-other",
+      "files": 59
+    },
+    {
+      "name": "03-upstream-skills-tests",
+      "files": 77
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 228,
+      "sha256": "2f2a570c03ea8af30c5b3276c86751ae14a2d474b34d873bba47fdc87e67b5c8",
+      "batch": "01-core"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 793,
+      "sha256": "0b9e82b1c9ad5b94ae1a5d71a276514eb781a90f46ed082c0c98895a4c8ba0c5",
+      "batch": "01-core"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1160,
+      "sha256": "95a659bfe9edb615471b7a3613ae09c5408d2a0e6a2108b5121ac1e1bf8dc5b5",
+      "batch": "01-core"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3761,
+      "sha256": "d66bf820381fce427343ef7f94bbab62ea848c6b575cc2dc6572bd0677775504",
+      "batch": "01-core"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1085,
+      "sha256": "87ee47e5d16b515f236eb7216deb0a1c0894d56451520c839fc8942aa8d9ac1f",
+      "batch": "01-core"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "bytes": 2016,
+      "sha256": "ea15d0a3a5e9499813bf5cf578a7fec828a033f8168beaed88d6f283d63965e2",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/BROWSER_UPLOAD_PLAN.md",
+      "bytes": 5135,
+      "sha256": "39340468a757e83a6bf8deaf44373fc1a1c0e7a53b70549ac0f3b2369cc2efcd",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/INTEGRATIONS.md",
+      "bytes": 12503,
+      "sha256": "ec9f0ebf931f82e4034ca3e5b57038a1d0e7b6739ea4adb2a3a49ffb9c03e205",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/PARITY.md",
+      "bytes": 7364,
+      "sha256": "a56ac89bf35db7bdb8a9f95b87c7bc7ffb541ecd36c8f5e4b184134cabc6d491",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/PUBLICATION_AUDIT.md",
+      "bytes": 6627,
+      "sha256": "49b31fa83c6289d3c871e0273fd453e20c5c9d94fe51a3cb1b68b1538b156b5c",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/STUDY_REVIEW.md",
+      "bytes": 2519,
+      "sha256": "47d5235f6bc72dcf5621e0c023b9d36dd998b18047b4b2dcf49b8984a478bb61",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/UPSTREAM_REVIEW.md",
+      "bytes": 5804,
+      "sha256": "ec3d4ca8914a17e51dea75982b354e95976b57a2b8d6f8dfca0547df6e1ae3cf",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/USAGE.md",
+      "bytes": 2828,
+      "sha256": "7d1d4526e8029ab5abc01b5f094d24c3ca9c9852827b6f288b59a0bc64c6a58c",
+      "batch": "01-core"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "bytes": 4152,
+      "sha256": "eff60b70de37fde2e850ca90cf68eef99080763cf17f1443deafbdb6a9d99032",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/LICENSE",
+      "bytes": 1070,
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/__init__.py",
+      "bytes": 66,
+      "sha256": "9972ad5a4717bd5b3ded53d98bfc38505ee3b251ccff8444e007188260c28337",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/guard.py",
+      "bytes": 4622,
+      "sha256": "2595a78d79794534a2101304c7ce389fc2e583189fc596df69c4b8b65cdda523",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/host_adapters.py",
+      "bytes": 9441,
+      "sha256": "d5ecdc27ee8b789a9fb6ff2b15ea67fe9ea149fe98d36f188ba3ffe86fcfae39",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/__init__.py",
+      "bytes": 2035,
+      "sha256": "e1415532fb346d5aa44a12df8a61acc54c7748a477b730206f6d385140f11198",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/_env.py",
+      "bytes": 3269,
+      "sha256": "4309dda1cd5c0fab80baf0b0987e462766046a3879b6ef7c2d4648361912da95",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/apify_client.py",
+      "bytes": 16006,
+      "sha256": "3c6153b0bd54186101720a257a389e3c17f742b8092a832bbeccd2677a7e5842",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/approval.py",
+      "bytes": 1736,
+      "sha256": "9251389b96fc753a336b735686754d89617cd29dda701fd05c23bacc666a409d",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/backend_selector.py",
+      "bytes": 36101,
+      "sha256": "0da21b93dee87e801f34d95ea2428c8482e5034f8e5cf558d7a06de0ce28f319",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/grounding.py",
+      "bytes": 6013,
+      "sha256": "7fbc7504d9ff9793967cb25e15250dcf79e0747c6a2961c627cc051e519ec890",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/judge.py",
+      "bytes": 10225,
+      "sha256": "0efbacebb7b9d31a1a12dee87e0b252902f500ce6032b15b573345d382d2e17f",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/memory.py",
+      "bytes": 21400,
+      "sha256": "00c2eb37b509e5509eb7f52e2439e8ed107e7d343857db7a7780f45ddaf82cb6",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/pixfaro_client.py",
+      "bytes": 16006,
+      "sha256": "ca58a4c01d5268ff21a30d1426b0df563d04cda518575c77b25d8309542d1d69",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/publora_client.py",
+      "bytes": 14566,
+      "sha256": "9ad55b3bda0146103304a25751813cfb4c11f76f9a6d78aeab2d5c3ff47f259d",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/url_parser.py",
+      "bytes": 4473,
+      "sha256": "1238aefe56aaabae07baa9ae801aa5f9a83dc3bb003c12e4b6e08a8195961afd",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/lib/voice_stats.py",
+      "bytes": 5327,
+      "sha256": "b083c4ba3b8cc6c7ac043d67a65e09f168d452935db684e38f8639d415cbd470",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/mcp_registry.py",
+      "bytes": 3944,
+      "sha256": "1a28770b5d60ee299022b96e55f296d322940409ca042f9985d5e69f17caa15a",
+      "batch": "01-core"
+    },
+    {
+      "path": "integrations/transport.py",
+      "bytes": 1175,
+      "sha256": "2a11e88b167b266985a00b2a2bef16eeb6f10bb9a1cf5dde30d13d47a7918cb9",
+      "batch": "01-core"
+    },
+    {
+      "path": "references/EVIDENCE.md",
+      "bytes": 4569,
+      "sha256": "98c49c873aa771a0e0d6797efb9871adb2f9886077d66b644f165f5b9697c43d",
+      "batch": "01-core"
+    },
+    {
+      "path": "references/EXPERIMENTS.md",
+      "bytes": 2037,
+      "sha256": "0e06c3188603e6457918a75204bd87b595cfa77d88e91a79b219df2330304b99",
+      "batch": "01-core"
+    },
+    {
+      "path": "references/HOOKS.md",
+      "bytes": 2882,
+      "sha256": "ae3c30a2a70d16941e6f89796bcc0caccdb3ef7ad93db428b56c301174e25333",
+      "batch": "01-core"
+    },
+    {
+      "path": "references/ICT_PLAYBOOK.md",
+      "bytes": 4240,
+      "sha256": "5f3daa6638a7e7855d7cdfb4c7395bb7a7cdb0a4a05f9ded954368adc5942fc3",
+      "batch": "01-core"
+    },
+    {
+      "path": "references/OPERATING_RULES.md",
+      "bytes": 2872,
+      "sha256": "89e341cb2b433864b74dbe17d36cd4690e181eb68180748ce2d21ceb2fc043d3",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-comment-drafter/SKILL.md",
+      "bytes": 2108,
+      "sha256": "25bab14e2bd19b500c2cfc4280d8bf4e8c5d2cad7099cf960228db84a3875542",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-content-planner/SKILL.md",
+      "bytes": 2200,
+      "sha256": "7374950357285ba87bbc15b1cd36a318bade33ba60e09d0a83f32b59d095b95c",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-employee-advocacy/SKILL.md",
+      "bytes": 2297,
+      "sha256": "66b37637d5494c91f798a22945f4fe45c198874d6728998ff718eea955882457",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-engager-analytics/SKILL.md",
+      "bytes": 2276,
+      "sha256": "98452e8d7816111c7b8c1f20ccd576ceb2803bf5c16c7c9e2c6d564a52d85b39",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-hook-extractor/SKILL.md",
+      "bytes": 1772,
+      "sha256": "7e6b273d4fff5c855d7785745c17c83c635451a3993ba5a6ee2593128e6e680c",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-humanizer/SKILL.md",
+      "bytes": 3188,
+      "sha256": "119725154bce6aa03c1dc10b2b885528fc1731ea62f4b37ae284cb10ebdae9b9",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-interviewer/SKILL.md",
+      "bytes": 2371,
+      "sha256": "08419c6525da4b40d9933353b03a07fab7dd1c53f1dc99db21c32a7d9722442d",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-post-writer/SKILL.md",
+      "bytes": 2710,
+      "sha256": "feb422439d9bd7082436c04e40614b83ede062909c885995e804961feb0a7c17",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-profile-optimizer/SKILL.md",
+      "bytes": 2365,
+      "sha256": "0edb5ace45fe26169bd544f3d94991b3778ef088bb8735a414e783a287d90c0f",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-reply-handler/SKILL.md",
+      "bytes": 2391,
+      "sha256": "ed637d16e65f534cf51dfe4895e4456a042dfb85cde4a60ed60c8c668f4be806",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-repurposer/SKILL.md",
+      "bytes": 2135,
+      "sha256": "98484fc31943a1d98b430679c8fcfaacf3b34e60561a26b53abb3d336a98a6b2",
+      "batch": "01-core"
+    },
+    {
+      "path": "skills/linkedin-thread-monitor/SKILL.md",
+      "bytes": 2377,
+      "sha256": "750aaff40a42af30e16748d192c595ba56cefdf6fae82c70bbb521066b4aec16",
+      "batch": "01-core"
+    },
+    {
+      "path": "tests/TEST_PLAN.md",
+      "bytes": 6438,
+      "sha256": "cfdf383b8c7662564b9747c2602b13e2cddaca88f79b9dc19f4467f73ca694d9",
+      "batch": "01-core"
+    },
+    {
+      "path": "tests/static_check.py",
+      "bytes": 5407,
+      "sha256": "dc4f5d7fef9fd7de9bde1d30958c00c34d835f8e4022bdf099f60e417cb509ff",
+      "batch": "01-core"
+    },
+    {
+      "path": "third_party/linkedin-skills-LICENSE",
+      "bytes": 1070,
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "batch": "01-core"
+    },
+    {
+      "path": "third_party/upstream-manifest.json",
+      "bytes": 68382,
+      "sha256": "8bd9ec1f7515e9ffeb2019505a430e59eeccba7755b8d072025d24cb9427c5a1",
+      "batch": "01-core"
+    },
+    {
+      "path": "third_party/upstream-source/.agents/plugins/marketplace.json.txt",
+      "bytes": 401,
+      "sha256": "11bad3145534d8736084f19c9aefc97a5698c48db5da92d4ab3cb7bb7c75b8f8",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.claude-plugin/marketplace.json.txt",
+      "bytes": 1776,
+      "sha256": "367efaeccca123fa2e57bcd7df6d76b969268c54b69524b45e120760f76fa52e",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.claude-plugin/plugin.json.txt",
+      "bytes": 841,
+      "sha256": "1538d15afec8ede5f042c9e7a14074afc5e4e1a34fca14f22d1e944cc8aaddd0",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.codex-plugin/plugin.json.txt",
+      "bytes": 1785,
+      "sha256": "52705049f551ef349f4261596aa42556b62b6029aaa692a26ecd539838694907",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.codexignore.txt",
+      "bytes": 100,
+      "sha256": "c20141a93a479c7a544c7e4ebaae520c70c85be9c1248e082187ae4b8f15d9dc",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.env.example.txt",
+      "bytes": 4334,
+      "sha256": "9dc1bd49217bf685c5ac9387203dd24d4920ac4fad809e23819c92d004d08408",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.github/dependabot.yml.txt",
+      "bytes": 205,
+      "sha256": "e355c2fd8769e2be7ea27a63ea574fa64dd24254d92ddd547456b53712283ccd",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.github/workflows/hol-plugin-scanner.yml.txt",
+      "bytes": 614,
+      "sha256": "1df267eac4982396def055651a9504f6cc35fcd2072758f143312de4b3021546",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.github/workflows/verify-references.yml.txt",
+      "bytes": 1354,
+      "sha256": "50bba6e3a200ffc3c38aa75950917838e9183711fc2a44903a5058964eb588ba",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/.gitignore.txt",
+      "bytes": 580,
+      "sha256": "5fd81d75e2c1fa98338e8b7a13b2a481bd389254db005b6715dbdeaf583a700b",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/AGENTS.md.txt",
+      "bytes": 11038,
+      "sha256": "40d0ce61933cb14b59f5aec2c50d8c56307cfb03edd34c73c311730846440765",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/CLAUDE.md.txt",
+      "bytes": 13500,
+      "sha256": "d44e7d803453a91f04bc25d957b3962fb810195ed9e716c55d208b3b1e90a561",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/LICENSE.txt",
+      "bytes": 1070,
+      "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/README.md.txt",
+      "bytes": 33155,
+      "sha256": "2a87b70f744affe20fdb2dbf064a6e53cad55dc0821360aecdffd71170787d52",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/SECURITY.md.txt",
+      "bytes": 2707,
+      "sha256": "7cac650ea197a7b643e5cc586ccf53d59d7bebfb0cc86b60338bef8b51a074d1",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/SKILL.md.txt",
+      "bytes": 5200,
+      "sha256": "1b8af0a17f23aedce607b6674cb6507f2c1204092e77ba65a8d9d5a470df43a2",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/evals/plugin_cases.json.txt",
+      "bytes": 3693,
+      "sha256": "93bde850eb7605ca293a370d284b82e8f6f2802bdd17cfaa8d8eac630c03c4a8",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/evals/plugin_evals.py.txt",
+      "bytes": 8902,
+      "sha256": "33fd4fa116cdbc8e42ce0a55373f5b333501933e9b1d598e60045c01278337dd",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/evals/run_evals.py.txt",
+      "bytes": 34833,
+      "sha256": "87540179fa67addbf12ec469b5a60cb7393ae25c910ddd22c050ccd393fcc24f",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/__init__.py.txt",
+      "bytes": 2035,
+      "sha256": "e1415532fb346d5aa44a12df8a61acc54c7748a477b730206f6d385140f11198",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/_env.py.txt",
+      "bytes": 4188,
+      "sha256": "1b02da65cff676e393560696afcdb006409e72485a745d7d3737aeffd6abd27d",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/apify_client.py.txt",
+      "bytes": 15885,
+      "sha256": "6a311d4e70d84c6a973afb0b9ab4107c88fcf53e910fc86e65b8e47db6210f36",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/approval.py.txt",
+      "bytes": 1736,
+      "sha256": "9251389b96fc753a336b735686754d89617cd29dda701fd05c23bacc666a409d",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/backend_selector.py.txt",
+      "bytes": 35899,
+      "sha256": "5eaa0b0825053ca5db48d879b06236580df9486da577d07a89900894210f6cdd",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/grounding.py.txt",
+      "bytes": 6013,
+      "sha256": "7fbc7504d9ff9793967cb25e15250dcf79e0747c6a2961c627cc051e519ec890",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/judge.py.txt",
+      "bytes": 10225,
+      "sha256": "0efbacebb7b9d31a1a12dee87e0b252902f500ce6032b15b573345d382d2e17f",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/memory.py.txt",
+      "bytes": 21400,
+      "sha256": "00c2eb37b509e5509eb7f52e2439e8ed107e7d343857db7a7780f45ddaf82cb6",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/pixfaro_client.py.txt",
+      "bytes": 15883,
+      "sha256": "773b9e1772448c923316a07d6a1b037c9796e5c030056f05262551ffe061dc4d",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/publora_client.py.txt",
+      "bytes": 14443,
+      "sha256": "fdac02332f1db927766871946e5e8958a4a2819beb391754cd40196cabcf1607",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/url_parser.py.txt",
+      "bytes": 4473,
+      "sha256": "1238aefe56aaabae07baa9ae801aa5f9a83dc3bb003c12e4b6e08a8195961afd",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/lib/voice_stats.py.txt",
+      "bytes": 5327,
+      "sha256": "b083c4ba3b8cc6c7ac043d67a65e09f168d452935db684e38f8639d415cbd470",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/algorithm-heuristics.md.txt",
+      "bytes": 8429,
+      "sha256": "974919862022d577372c71bffbd1adf9a0b229b2950886308cce4a83256dd274",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/engagement-metrics-taxonomy.md.txt",
+      "bytes": 2680,
+      "sha256": "70066d8c125510a95221c6f9615e760a9d8e58a55ec4045c94604ed80760e0a1",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/founder-topics.md.txt",
+      "bytes": 14523,
+      "sha256": "3336c7e36a592361a36824d29b61f05f299eafcfa6ea93a887b26f7b48ff647c",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/hook-formulas.md.txt",
+      "bytes": 40431,
+      "sha256": "7909ce17e1ae4332aaf38fa5d9dcf9e0f749b39ac371bb64db452558a1bc8c81",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/industry-benchmarks.md.txt",
+      "bytes": 3805,
+      "sha256": "efdbc6e8cd83972301caeaf562302d3aa06a5d0531a35d83bfe348ba9b1f2b98",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/mcp-read-layer.md.txt",
+      "bytes": 8009,
+      "sha256": "344717b9bf8b223ce894979646ea934e686bd4861c5b143318b0ebb0e8282c9d",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/memory.md.txt",
+      "bytes": 7427,
+      "sha256": "246e3183c65a89456045c0002713d0f29230386cf25cbaff3f6af8fd4e1f1a10",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/operating-rules.md.txt",
+      "bytes": 6503,
+      "sha256": "8773625b84392f6617b7db210fd0d769362efc5d202b08bcbd03335fa146211c",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/precedence.md.txt",
+      "bytes": 5887,
+      "sha256": "d248874c876d7fc1dedd685e722af935e600c7e728eebb1968deed5a98613e26",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/story-bank.md.txt",
+      "bytes": 3596,
+      "sha256": "5ef69361def9f53b5c3533b1bbcc413e35a2c8c03f00a1224095d8f0f94ab857",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/untrusted-content.md.txt",
+      "bytes": 3101,
+      "sha256": "d96a8e3e90072443883ce7567e1c59d1f10db6a2622281ff9764be0eea827d0e",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/voice-profile.md.txt",
+      "bytes": 3008,
+      "sha256": "0b57c1d3c6f7de5a0e456195d3b50abf4fef8bd4b157a19b4e92698665b8eada",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/references/voice-rules.md.txt",
+      "bytes": 2775,
+      "sha256": "bd917ac20570f1e3e113ad10337af5a8d80e2c4e9666398cda89940f8ffcdb7a",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/requirements-dev.txt.txt",
+      "bytes": 443,
+      "sha256": "bac0bd0f35ad8678b0cea524d7a3478d4f715cdef7ece0258b50d4bc67cedd75",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/requirements-lock.txt.txt",
+      "bytes": 238,
+      "sha256": "923975adb46cab2b74cb59af14eafc027278c6b3831202af63a5b8c600b94752",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/requirements.txt.txt",
+      "bytes": 38,
+      "sha256": "6602f8cb4d70a2d3001dd4fb9b52965429afed672fa1c2880ffc93ce0b398aa3",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/check_actor_inputs.py.txt",
+      "bytes": 5936,
+      "sha256": "02318cfbed811c592926ae23099bb7a9b368f97ccbafad4c8a6cd39bdab3179a",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/check_config.py.txt",
+      "bytes": 15162,
+      "sha256": "5877a20485ae0aff55c26eb5aa3ccb4e6f5b07955e39792c1c3c84dc10fce03c",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/check_frontmatter.py.txt",
+      "bytes": 3856,
+      "sha256": "f52ca33a25571e48acd6456f6e480eb069963fda585d06a741df0c21700b19ef",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/check_markdown_references.py.txt",
+      "bytes": 1743,
+      "sha256": "12893654b48eca05311d745a8c626b50632d21bebd5319cb93326049e5f179d4",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/check_no_secrets.py.txt",
+      "bytes": 4899,
+      "sha256": "3efc6b833ef0495b3910e38338be065f1d6a1c99e2c3dd71c0a7f2716d1f983b",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/judge.py.txt",
+      "bytes": 4439,
+      "sha256": "7ad4c3f7450cb6fa9002de92d5ae199d913edcd1710388672bd4c69750f6f40a",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/memory.py.txt",
+      "bytes": 3585,
+      "sha256": "9f8bb8620ea40cf7053ead4179c78fb4531586fb46405c139840f4453eb909dc",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/post_comment.py.txt",
+      "bytes": 3015,
+      "sha256": "3dfec2df8f1b54813c608ea12384eebdef8385a2961528ebf92b5b67d047f415",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/schedule_post.py.txt",
+      "bytes": 4459,
+      "sha256": "883f25a4ed7513df1c81b339dfe9adeb6b445042e980e129688bc25262d25576",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/selftest.py.txt",
+      "bytes": 24655,
+      "sha256": "867012cc32399043c78b264bbc30d383a6d1a540cf1d140cedf0b08d140ba749",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/sync_codex_marketplace.py.txt",
+      "bytes": 4337,
+      "sha256": "749a53b43415e0db41c15d26068d65c482aee231af4063a5ff73670718a0f67f",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/scripts/voice_stats.py.txt",
+      "bytes": 2491,
+      "sha256": "f359a94bfefb6b8b3d8978f16289ce9da4f8eda22ae4723e636b7dbaef534699",
+      "batch": "02-upstream-other"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-comment-drafter/SKILL.md.txt",
+      "bytes": 10249,
+      "sha256": "2e2d39176106883e693633cf5d9a79882fef43a08795c651ac0742e76e5b3c74",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-comment-drafter/references/comment-templates.md.txt",
+      "bytes": 7855,
+      "sha256": "496fcb4852c2e79e601eaf23ac79a978b3fe3096076518269254e00bf427be17",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-comment-drafter/references/examples.md.txt",
+      "bytes": 433,
+      "sha256": "3c1d891b8c66b9654d73ddbe62a359720ec389cc3b2be489810cc8e00dee47c3",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-comment-drafter/references/voice-rules.md.txt",
+      "bytes": 96,
+      "sha256": "2f34986133c7ab70c00ebc92fade4e060dcff903e0c1cb3dca64e0f96bebe701",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-content-planner/SKILL.md.txt",
+      "bytes": 9460,
+      "sha256": "384a50460197f6d5420e7f372bd624636951b8bf4a1935506a0ab8a281846966",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-content-planner/references/example-plan-week.md.txt",
+      "bytes": 5166,
+      "sha256": "b7f5da1fab977e42ceaa1b5c4714f22bf1ef9bdf8ea3f2057a19bdd3babac4c6",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-content-planner/references/pillars-framework.md.txt",
+      "bytes": 9636,
+      "sha256": "399e53bf059e1d386e7d1877c7da7c5aaeb6747c363cfce28ef7ada60b18c645",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-employee-advocacy/SKILL.md.txt",
+      "bytes": 6697,
+      "sha256": "a20131347574fec80f76196d9f858f69eb0965c07ad2d006934bef5675aa7c91",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-employee-advocacy/references/advocacy-principles.md.txt",
+      "bytes": 3564,
+      "sha256": "3fc6f918bd5c1c46b8f272e05b9d75075db4862a7531c9604c21a103505941b4",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-employee-advocacy/references/governance-playbook.md.txt",
+      "bytes": 5482,
+      "sha256": "a3955bd7d050b2b5961d67fa2023fa924b1f7f28d514786d525fcec446873bee",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-employee-advocacy/references/team-cadence-matrix.md.txt",
+      "bytes": 3788,
+      "sha256": "eaa81e3752353e0fa1dc73d36ad30fe1d9588722df20a6943796d303ebc4190f",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-engager-analytics/SKILL.md.txt",
+      "bytes": 7751,
+      "sha256": "947377eb90dd6aa46b7c4ec1a226467ffea1da884f94f3d8b3d37fb5d30693c9",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-engager-analytics/references/output-spec.md.txt",
+      "bytes": 2100,
+      "sha256": "b75daf78585f573263dd182731041ff7ad2499b9fa51c7a29891021bc4f7542f",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-hook-extractor/SKILL.md.txt",
+      "bytes": 5320,
+      "sha256": "45e8bfd1ec4abb8d30243de63fb3217482b81344838d74fb2d75039b3577ec9b",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-hook-extractor/references/classification-rules.md.txt",
+      "bytes": 3381,
+      "sha256": "a936a09b9ff8c9336112f0364c096d74a9c74ca4bb624149aba60cdf3f930203",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-hook-extractor/references/examples.md.txt",
+      "bytes": 959,
+      "sha256": "b346c97edeaa0c51f02e27d7ca26a2aaf0afb629c93d0b16e3d642419be68256",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/SKILL.md.txt",
+      "bytes": 19671,
+      "sha256": "8ba0af1a5deb5bdfacd49892674ffa9ce8dd2a5440cbd33fc7120e07295090ea",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/audit-ai-tells.md.txt",
+      "bytes": 11884,
+      "sha256": "87baf1ae90f04d2c8c5cb519ab65ecf48f961730548deeadcc737d51f22cb104",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/audit-checklist.md.txt",
+      "bytes": 3951,
+      "sha256": "97d56b8c0437547a305fddbcb741829835534369f8b9f6bb7e1911ea3943b496",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/audit-examples.md.txt",
+      "bytes": 452,
+      "sha256": "932c6a2465f02946f113a22ec9f882bffb3d6e4bda69c98770379a147d553de0",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/detector-list.md.txt",
+      "bytes": 6227,
+      "sha256": "fe4022919aa78e9a462e62387d6c4409e3ec75c125a6382c3513195d5afa0f4c",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/emoji-patterns.md.txt",
+      "bytes": 3845,
+      "sha256": "0d0334be2d4cf9700876cda92d2d8992a0d713aa2044059e5e1a340df8831c27",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/examples.md.txt",
+      "bytes": 1441,
+      "sha256": "5c30bb5699ff29661dadb5fa63438792eff30b710f960c02520df6f5ec52ea7a",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/rules-explainer.md.txt",
+      "bytes": 15137,
+      "sha256": "b1fc35ea0a3d364ea0bcfbb50ade0c9bb7096e855ff9ac4c9c38786ce72bbcff",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/scrub-rules.md.txt",
+      "bytes": 27676,
+      "sha256": "9716865a9f78fb06f191c1b09836f28dcdb7753bee5336fe55d3754d6e90540d",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/tier-rationale.md.txt",
+      "bytes": 17700,
+      "sha256": "7c5fc51ff281adff25ba5e99b1dac3f7f70c615f90e61b80f45c4a97524e19fa",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/v3-changes.md.txt",
+      "bytes": 3232,
+      "sha256": "61ab67a0a48d058971d8480f579dd19033d0534a76e68aa3d24c7621f786af52",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/references/voice-fingerprint.md.txt",
+      "bytes": 5434,
+      "sha256": "2eb1af1a0b9a1f6a62dfb5ccd89f17cc73b99bfb883792fb8897a66acca40c4d",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/scripts/detectors.env.example.txt",
+      "bytes": 428,
+      "sha256": "26eaf2f5f05abef88e6f23aacaf636fc55289f9a91c5a8cbc47518a98451ded5",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/scripts/test_detectors.py.txt",
+      "bytes": 13315,
+      "sha256": "6d6b2fa88bddf6f006a538e622092efae134e9c413e9428221a2508b052faed2",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/detector-tester.md.txt",
+      "bytes": 6148,
+      "sha256": "91a5f3941c0af3be93b0d1eae6efb6df0837dce58af65468835913e54b7a4833",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/emoji-detector.md.txt",
+      "bytes": 3993,
+      "sha256": "fa4323dfc7792a025a29fd25d96ba13f29de9db6f99f1d5c2486b711e257696c",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/illustration.md.txt",
+      "bytes": 7875,
+      "sha256": "4e75abf5100e743130f9a016265809e41c6855547de5914d250fab8d498e4035",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/judge.md.txt",
+      "bytes": 4345,
+      "sha256": "9853c669be6fa82174eea7295fc4be9a884c0e60ef49d0ed0488cafc49fff117",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/learn-from-edits.md.txt",
+      "bytes": 3432,
+      "sha256": "386fd77596996d2a397ba868bb659c07a956c01490bf2a9a6540cf0dc79f451e",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/post-audit.md.txt",
+      "bytes": 4974,
+      "sha256": "83be4f7e755143780a4bcfb0bf3b8f8b592095816f07f80a87010ea56aa9605a",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/rubric-setup.md.txt",
+      "bytes": 4311,
+      "sha256": "2cb8ee5d3b0b5f14161b9ead032a875452895b7ace82b59c4f01487b78ba4947",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/rules-explainer.md.txt",
+      "bytes": 5371,
+      "sha256": "3b2a8c0b5eaab8fdc7ce1bcba77964a97712c42501f50b6ecac6891c1a64ca25",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-humanizer/sub-skills/voice-profile.md.txt",
+      "bytes": 3675,
+      "sha256": "6b09950701ad583362e73123c937c9578afae81f214a12d70995f4fab65b08b3",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-interviewer/SKILL.md.txt",
+      "bytes": 9786,
+      "sha256": "3d00afd3a32e76e7d8bf9949836fce8b595c65863ec5a0595129b196e0e303cb",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-interviewer/references/question-bank.md.txt",
+      "bytes": 4433,
+      "sha256": "eebde9772408326129a1cc98b8431034292bb58bd451ab494c58dad5c465ef9b",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/SKILL.md.txt",
+      "bytes": 17115,
+      "sha256": "74f0e0057f1bde140465024c5eff570564a66ddc9757eb46bd52542582198bc2",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/algorithm-heuristics.md.txt",
+      "bytes": 114,
+      "sha256": "52f2508ad1374bc8c5a021bcd4d6fa78a927822ad60bd2896656d7b8abebb0d1",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/hook-formulas.md.txt",
+      "bytes": 100,
+      "sha256": "3140a869ea0857039fbb12a11bb5e418d7ee8f49e7315afddcb6507bc214f0de",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/humanizer-checklist.md.txt",
+      "bytes": 6504,
+      "sha256": "36340062a0c8d119fae3da31923a6d1791cf7b6819f0cb263d95426a3e9290d8",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/pair-mode.md.txt",
+      "bytes": 2632,
+      "sha256": "914816fb112148fb313ffd18ca95511833a2f5fd5cd031b0c41c2670c746a272",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/reach-caveats-2026.md.txt",
+      "bytes": 2169,
+      "sha256": "c5a715e0f32e5adfe4b9c77806b57bdc7d1b9a2f605d8ff0b31a5f94986bfa64",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-post-writer/references/source-grounding.md.txt",
+      "bytes": 4095,
+      "sha256": "5bb6283ed08c00f42ae6dfbfcfddebc57f50292034d1415ae9467ff104193681",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/SKILL.md.txt",
+      "bytes": 6369,
+      "sha256": "2f38bb61549f194ecd27fd02aca1cb9176bf2de1bb388e514aad37fe61b1a8ea",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/references/about-section-templates.md.txt",
+      "bytes": 2717,
+      "sha256": "61d20273275e75409652ffc7f13affe6c572eee400a2c5298605c1b0a7c6aa0c",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/references/banner-photo-specs.md.txt",
+      "bytes": 2245,
+      "sha256": "918c60044be5f3ac555fb411e052f389738cbab8623c20ca39bf23275e0b07ea",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/references/experience-skills-rules.md.txt",
+      "bytes": 4045,
+      "sha256": "9dd685a08f59e306fa1ec58b68d2f727407fe6f42f36aab2bd45ff5cb4210282",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/references/featured-section-playbook.md.txt",
+      "bytes": 3125,
+      "sha256": "ef3209ad7177bab98b497b877297dcc988a01351ab021f4d4bbc656168d68976",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-profile-optimizer/references/profile-headline-formulas.md.txt",
+      "bytes": 2296,
+      "sha256": "8307154ec1c8a5b8eeb9dddd367a3e6d98711a3d9c8a095621dc21dfd5781e3d",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-reply-handler/SKILL.md.txt",
+      "bytes": 15770,
+      "sha256": "ec7100a9c93a50daf3f1f9b03f6d3a0c527fae7487519b0744dc8baca52c81fa",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-reply-handler/references/examples.md.txt",
+      "bytes": 1322,
+      "sha256": "6cfc52ab82628d6b0840fd0854ad4592fa1d270bc591ae7c083c0b8bd20d6b34",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-reply-handler/references/filtering-rules.md.txt",
+      "bytes": 2666,
+      "sha256": "06238bd00828b4fddbb24e859015d8de8b982e88489f0188bf980991e7ecda38",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-reply-handler/references/reply-templates.md.txt",
+      "bytes": 2297,
+      "sha256": "6892fbd90ab2b5ff15e18f49587cc64aab347cb12328abc23bb5996063911ab7",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-reply-handler/references/threading-rules.md.txt",
+      "bytes": 2930,
+      "sha256": "f4fd5974a5e9639bbd31bbc1af5e067aa24fc40f71441e2d325b50eefba504cf",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-repurposer/SKILL.md.txt",
+      "bytes": 7739,
+      "sha256": "5034031d3db3a2ccd965ce1ab16d60e7aa3f6233aa003195b086a5800b01221b",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-thread-monitor/SKILL.md.txt",
+      "bytes": 6429,
+      "sha256": "a9eb720a804a0ebd5e5f3c4006376bf6949e6b7e44fbf8a4aa1eba2847a1f5f8",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-thread-monitor/references/output-spec.md.txt",
+      "bytes": 1219,
+      "sha256": "462d8f001365c3a28ca4668e3adf3dadbc953ab97cf66033c1da845573fbc260",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/skills/linkedin-thread-monitor/references/thread-timing.md.txt",
+      "bytes": 3572,
+      "sha256": "7ad105f964a8e06df292d36ade7cab5087ea36ef7f32fa7d1bc23f34871f8ee9",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_author_memory.py.txt",
+      "bytes": 27617,
+      "sha256": "ce8a4093ecce8d121ceb2090ade7b1bbe2f55725a1ae839d007605e3ee5d0545",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_client_behaviour.py.txt",
+      "bytes": 21014,
+      "sha256": "4a21ffdcf667ce00b1848478c5d21f4ee49fea24665ef22acbaf6ee693af0c8b",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_detector_tool.py.txt",
+      "bytes": 6245,
+      "sha256": "7bc55681d11dd51ca1bd4ed5ed2f3bbaac65621c06c2a8fb68df9c067342cc07",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_eval_runner.py.txt",
+      "bytes": 2312,
+      "sha256": "a77796405de4758735d311af6706691611a06bcc510ce21e8d739bb20f6bcd0c",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_instruction_integrity.py.txt",
+      "bytes": 19050,
+      "sha256": "122e3d5aacf7bc27944495b4afa2ed24af36b60600ea16cdbb93ed32fa692abf",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_mcp_read_layer.py.txt",
+      "bytes": 6657,
+      "sha256": "e8ff64cc3397e23fbc765efe319a76eecf755b557ae8fb92b7bd84daf99fc3b7",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_memory.py.txt",
+      "bytes": 10686,
+      "sha256": "ca2548814c3f26a740206130db6fbba494fcc86eaca538a4e663fefa92bfab64",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_pixfaro_client.py.txt",
+      "bytes": 6871,
+      "sha256": "6a388687de54e111d66e4989fbd24b7dccedd06de92dafaf100560ce428ca1b7",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_publora_shapes.py.txt",
+      "bytes": 4680,
+      "sha256": "ec9ef7c7fe77ab5b8c3dc1ffa8cd61c78ba2ef90b3946ce3e37a99fbd8c0de40",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_response_shapes.py.txt",
+      "bytes": 11841,
+      "sha256": "0e8f247b46a2db6dde2d54375965ec22a340da5ca02d9653ea798021227cc576",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_rules_loaded.py.txt",
+      "bytes": 5046,
+      "sha256": "6730874e5a04f28681a1718587c11d47ef59ecea7979040c4f2ce1143712a6f7",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_security_boundaries.py.txt",
+      "bytes": 7147,
+      "sha256": "a86fdc7e998335f233156c33fe814f2eca301ff237acaddebcf879e567d4186d",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_skill_contracts.py.txt",
+      "bytes": 5182,
+      "sha256": "1500729e0eb429a8c8c55450ef6d892ec0d010267ed46d0682ace5639e9ad849",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-source/tests/test_text_encoding.py.txt",
+      "bytes": 4960,
+      "sha256": "d222e868ac9efd3b4ee25289d1a1a93e33c93d3bb152d6da647f13487fa079fa",
+      "batch": "03-upstream-skills-tests"
+    },
+    {
+      "path": "third_party/upstream-tree.json",
+      "bytes": 115864,
+      "sha256": "1beb6d7956b80f8e247367ac7cca5ae79f8ec0a95f17a0427127e955f6f8ee41",
+      "batch": "01-core"
+    }
+  ]
+}
